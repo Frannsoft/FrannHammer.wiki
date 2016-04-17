@@ -6,6 +6,11 @@ Thanks for checking it out.
 
 You'll need to get an account to login in with prior to pulling back data as the API is still under heavy development.  If you're interested, feel free to email me at the address listed in my profile (Frannsoft).  Requiring auth to pull back data won't always be the case necessarily, but it helps keep track of who's using it while things are being rapidly changed.
 
+All that's required for an account is:
+* Email
+* Username
+* Password
+
 Once you have an account you'll be able to pull back the majority of the data hosted.  This data currently includes:
 
 * Character names, image urls (that are used on the existing KuroganeHammer site) and descriptions
