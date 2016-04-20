@@ -24,7 +24,7 @@ http://admin.kuroganehammer.com/swagger
 
 In order to make calls on the help docs login via your credentials in the upper right.  After clicking 'Login', wait just a moment and you'll get back a message box stating you've been logged in to the docs.  You can now test out the api!
 
-NOTE: You'll need to login each time you hit this Swagger page.
+NOTE: You'll need to login each time you hit this Swagger page (NOT each call you test out).
 
 
 
