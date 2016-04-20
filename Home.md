@@ -18,4 +18,14 @@ Once you have an account you'll be able to pull back the majority of the data ho
 * Move data - Throws, Specials, Ground/Aerial moves
 * Ranked attribute data - Who has the #1 Max Air Speed, all Run Speeds ranked, etc.
 
+Live api documentation can be found at the link below.  Be sure to get an account created prior to making requests (directions above).  
+
+http://admin.kuroganehammer.com/swagger  
+
+In order to make calls on the help docs login via your creds in the upper right.  After clicking 'Login', wait just a moment and you'll get back a message box stating you've been logged in to the docs.  You can now test out the api!
+
+NOTE: You'll need to relogin each time you hit this Swagger page.
+
+
+
 
