@@ -1,5 +1,7 @@
 # KuroganeHammer.Data.Api
 
+The main API to be consumed.  More information and live help docs on this can be found at: http://admin.kuroganehammer.com/swagger
+
 ### KuroganeHammer.Data.Api.Controllers.AccountController.ChangePassword(model)
 
 Change a user's password.
