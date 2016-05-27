@@ -1,6 +1,8 @@
 # KuroganeHammer.Data.Core
 
-This is used internally by the Web Api, but can be consumed normally.  Contains all of the Core classes for scraping the existing KH site as well as all calculator logic (mimicking the existing calculator app).
+This is used internally by the Web Api, but can be consumed normally.  Contains all of the Core model classes for scraping the existing KH site as well as all calculator logic (mimicking the existing calculator app).
+
+NOTE: Does not have the actual site-scraping logic.  That can be found in the .WebScraper project in this repo.
 
 ## Calculator
 
