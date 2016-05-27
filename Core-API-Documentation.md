@@ -1,5 +1,6 @@
 # KuroganeHammer.Data.Core
 
+This is used internally by the Web Api, but can be consumed normally.  Contains all of the Core classes for scraping the existing KH site as well as all calculator logic (mimicking the existing calculator app).
 
 ## Calculator
 
