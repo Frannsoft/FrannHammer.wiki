@@ -19,6 +19,9 @@ This allows consumers to pull back the following types of data from the existing
 - Character details such as image links, color theme from KuroganeHammer.com, descriptions, etc.
 - Movement details such as Weight, Fall Speed, Run Speed, etc.
 - Move details such as active Hitboxes, First Actionable frames, Knockback Growth, etc.
+- Calculate Versus mode Knockback, Rage, Shield stun.
+   - More options exist in the [Data.Core project](https://github.com/Frannsoft/FrannHammer/tree/master/KuroganeHammer.Data.Core/Calculations), I just haven't made public API calls for them yet.
+   
 
 The live docs (above) are a great place to see the full capability and how one can use it.
 
