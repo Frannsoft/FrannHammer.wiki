@@ -22,4 +22,4 @@ This allows consumers to pull back the following types of data from the existing
 
 The live docs (above) are a great place to see the full capability.
 
-NOTE: The API is in beta.  Changes are being made that could affect public calls.  I'll be sure to post those types of changes in this repo.  If you have an issue, feel free to open one up on the [Issues](https://github.com/Frannsoft/FrannHammer/issues) page or email me at the link in [my profile](https://github.com/Frannsoft).
+NOTE: The API is in beta.  Changes are being made that could affect public calls.  I'll be sure to post those types of changes in this repo.  If you have an issue, feel free to open one up on the [Issues](https://github.com/Frannsoft/FrannHammer/issues) page or email me at the address in [my Profile](https://github.com/Frannsoft).
