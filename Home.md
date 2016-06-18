@@ -8,8 +8,7 @@ Live API documentation can be found at the link below.
 
 http://api.kuroganehammer.com/swagger  
 
-Standard API docs can be found for the api here: 
-https://github.com/Frannsoft/FrannHammer/wiki/Web-API-Documentation
+[Web API docs here](https://github.com/Frannsoft/FrannHammer/wiki/Web-API-Documentation) - These are different from the Swagger docs above.  Rather than demoing calls and results, this is the server-side code documentation.
 
 [Data.Core docs can be found here](https://github.com/Frannsoft/FrannHammer/wiki/Core-API-Documentation).  This is the guts of the project.  You can use these locally, not everything has web api calls however so you might be responsible for some making any necessary calls yourself right now.  Currently, you need to build these in order to use them.  Depending on demand, nuget packages might be made available.  These libs are all created using C# 6.
 
