@@ -16,7 +16,7 @@ http://api.kuroganehammer.com/swagger
 
 This allows consumers to pull back the following types of data from the existing [KuroganeHammer.com](http://kuroganehammer.com) site:
 
-- Character details such as image links, color theme, descriptions
+- Character details such as image links, color theme, descriptions, etc.
 - Movement details such as Weight, Fall Speed, Run Speed, etc.
 - Move details such as active Hitboxes, First Actionable frames, Knockback Growth, etc.
 
