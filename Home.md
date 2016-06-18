@@ -4,9 +4,9 @@ Thanks for checking it out.
 
 ## Getting Started
 
-Live API documentation can be found at the link below.  Be sure to get an account created prior to making requests (directions above).  
+Live API documentation can be found at the link below.
 
-http://admin.kuroganehammer.com/swagger  
+http://api.kuroganehammer.com/swagger  
 
 Standard API docs can be found for the api here: 
 https://github.com/Frannsoft/FrannHammer/wiki/Web-API-Documentation
