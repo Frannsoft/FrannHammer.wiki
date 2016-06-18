@@ -11,4 +11,16 @@ http://api.kuroganehammer.com/swagger
 Standard API docs can be found for the api here: 
 https://github.com/Frannsoft/FrannHammer/wiki/Web-API-Documentation
 
-[Data.Core docs can be found here](https://github.com/Frannsoft/FrannHammer/wiki/Core-API-Documentation).  This is the guts of the project.  You can use these locally, not everything has web api calls however so you might be responsible for some making any necessary calls yourself right now.
+[Data.Core docs can be found here](https://github.com/Frannsoft/FrannHammer/wiki/Core-API-Documentation).  This is the guts of the project.  You can use these locally, not everything has web api calls however so you might be responsible for some making any necessary calls yourself right now.  Currently, you need to build these in order to use them.  Depending on demand, nuget packages might be made available.  These libs are all created using C# 6.
+
+### Features
+
+This allows consumers to pull back the following types of data from the existing [KuroganeHammer.com](http://kuroganehammer.com) site:
+
+- Character details such as image links, color theme, descriptions
+- Movement details such as Weight, Fall Speed, Run Speed, etc.
+- Move details such as active Hitboxes, First Actionable frames, Knockback Growth, etc.
+
+The live docs (above) are a great place to see the full capability.
+
+NOTE: The API is in beta.  Changes are being made that could affect public calls.  I'll be sure to post those types of changes in this repo.  If you have an issue, feel free to open one up on the Issues page.
