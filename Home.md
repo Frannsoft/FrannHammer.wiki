@@ -14,7 +14,7 @@ http://api.kuroganehammer.com/swagger
 
 ### Features
 
-This allows consumers to pull back the following types of data from the existing [KuroganeHammer.com](http://kuroganehammer.com) site:
+This allows consumers to pull back the following types of data from the existing KuroganeHammer site:
 
 - Character details such as image links, color theme from KuroganeHammer.com, descriptions, etc.
 - Movement details such as Weight, Fall Speed, Run Speed, etc.
