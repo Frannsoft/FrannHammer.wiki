@@ -9,16 +9,23 @@ This data can be retrieved for a specific character like so:
 ##### Movement data model overview
 
 - **id** - The Id of the movement entry as it exists in the database
+
 - **name** - The name of the movement entry
+
 - **ownerId** - The Id of the character who this movement entry pertains to
+
 - **value** - The actual value of the movement entry
+
 - **characterName** - The name of the character who this movement data belongs to.  Most likely going away
+
 - **thumbnailUrl** - The url of the roster-type image of the character who this movement data belongs to.  Most likely going away
+
 - **lastModified** - The datetime this data was last changed
+
 
 Additionally, movement data can be compared without being attached to a character-based request.  This means a call like the following will bring back all the movement data of a specific name:
 
-`/api/movements/byname?name=run%20speed` - //brings back the run speeds of all characters
+`/api/movements/byname?name=run%20speed //brings back the run speeds of all characters`
 
 Other queries revolving around movement data are being worked on and hopefully coming soon.  This includes
 
