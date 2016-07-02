@@ -4,6 +4,25 @@ Getting the move data for a specific character is a fairly common request.  To d
 
 `/api/characters/{id}/moves - //Gets back all the move data for this specific character`
 
+##### Move data model overview
+
+- **hitboxActive** - Frames in which the hitbox of this move are active
+- **totalHitboxActiveLength**- This is most likely going away.  Was intended to calculate total hitbox active frames.  Is currently unpopulated
+- **firstActionableFrame** - First frame on which you can perform another move. This will be the animation's end or the IASA frame if the move has one
+- **baseDamage** - Base damage values for each hitbox
+- **angle** - Angle at which the opponent will be knocked away
+- **baseKnockBackSetKnockback** - Base knockback of the move/Set knockback of the move (Determined by weight)
+- **landingLag** - Aerials only. Number of frames the character lags when they hits the ground during an aerial
+- **autoCancel** - Aerials only. Frames during which the character can land without the aerial move's landing lag. (They will instead suffer normal jump landing lag.)
+- **knockbackGrowth** - Knockback growth of the move
+- **moveType** - The type of the move.  Consists of Ground, Aerial and Special
+- **name** - The name of the Move
+- **ownerId** - The character who can perform this move
+- **id** - The Id of the move as it exists in the database
+- **lastModified** - The datetime when the move entry was last changed
+- **characterName** - The name of the character who performs this move (most likely going away)
+- **thumbnailUrl** - The url of the thumbnail for the character who performs this move (most likely going away)
+
 Think of the largest table on a character page on the KuroganeHammer web site.  This data is primarily representative of that table.
 
 However, we're not limited to just getting a character's moves.  Consumers can get move data of a specific name as well.  For example:
