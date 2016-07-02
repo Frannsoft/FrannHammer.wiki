@@ -25,13 +25,21 @@ This may seem complex at first, but just keep in mind the response body is forma
 A single row result contains the following:
 
 - **rank** - The rank of the object.  Same as the rank of a table row on the KuroganeHammer site
+
 - **smashAttributeTypeId** - The smash attribute type of the object.  More on these Ids can be found above
+
 - **ownerId** - The character this row data pertains to
+
 - **characterName** - The name of the character this row data pertains to.  Will most likely be going away soon
+
 - **thumbnailUrl** - The url of the roster-type image for the character this row data pertains to.  Will most likely be going away soon
+
 - **rawHeaders** - The actual header values contained to complete an entry of this smash attribute type.  For example, this single object would contain "MAX AIR SPEED VALUE" if we were bringing back all entries for Air Speed.  _May be deprecated for something better soon_
+
 - **rawValues** - The actual values as they correspond to the columns.  Each one of these is a character attribute model data type.  More information on those can be found [here](https://github.com/Frannsoft/FrannHammer/wiki/Character-Attribute-Data).  _May be deprecated for something better soon_
+
 - **parsedValues** - This nested object contains the name 'keyName' of the value column in this result as well as the value and smash attribute type Id.  This is the start of something more efficient (and may replace the rawValues and rawHeaders above.
+
 
 The response body will consist of an array of these objects.  Parsing them should allow you to bring back this type of data in a format similar to the tabular structure on KuroganeHammer's site.  Keep in mind this response model is still under construction.
 
