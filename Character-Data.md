@@ -1,4 +1,4 @@
-Pulling back Character data is a cornerstone feature as it leads into the majority of other data.
+Pulling back Character data is a cornerstone feature as it leads into the majority of other data. **This is great place to start if you are looking to figure out the basics of the API.**
 
 Lots of character specific information can be pulled back, such as movement, moves, attribute and metadata.  Here's how to do so.
 
