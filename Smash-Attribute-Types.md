@@ -39,7 +39,7 @@ A single row result contains the following:
 
 - **rawHeaders** - The actual header values contained to complete an entry of this smash attribute type.  For example, this single object would contain "MAX AIR SPEED VALUE" if we were bringing back all entries for Air Speed.  _May be deprecated for something better soon_
 
-- **rawValues** - The actual values as they correspond to the columns.  Each one of these is a character attribute model data type.  More information on those can be found [here](https://github.com/Frannsoft/FrannHammer/wiki/Character-Attribute-Data).  _May be deprecated for something better soon_
+- **rawValues** - The actual values as they correspond to the columns.  Each one of these is a character attribute model data type.  More information on those can be found [here](https://github.com/Frannsoft/FrannHammer/wiki/Character-Attribute-Data#character-attribute-data-model-overview).  _May be deprecated for something better soon_
 
 - **parsedValues** - This nested object contains the name 'keyName' of the value column in this result as well as the value and smash attribute type Id.  This is the start of something more efficient (and may replace the rawValues and rawHeaders above.
 
