@@ -14,7 +14,7 @@ Smash Attribute Types are important in relation to Character Attributes.  Each C
 
 An example of this is:
 
-[/api/smashattributetypes/3/characterattributes](http://api.kuroganehammer.com/api/smashattributetypes/3/characterattributes) - `//Get the airspeed as it exists on the KuroganeHammer character attributes airspeed page`
+[/api/smashattributetypes/3/characterattributes](http://api.kuroganehammer.com/api/smashattributetypes/3/characterattributes) `//Get the airspeed as it exists on the KuroganeHammer character attributes airspeed page`
 
 This data is brought back in a CharacterAttributeRowDto object.
 
