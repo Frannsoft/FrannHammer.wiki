@@ -3,8 +3,11 @@ Notation types help map data types in the database for values.  It's entirely po
 ##### Notation Type data model overview  
 
 - **id** - The Id of the notation type as it exists in the database
+
 - **name** - The name of the notation type.  E.g., Frames
+
 - **notationType** - The numerical value of the notation type.  This is useful for mapping out types of values without needing to check on an alphanumerical value like 'frames'
+
 - **lastModified** - The datetime when the entry was last changed
 
 To get back the available Notation Types our request is fairly simple:
