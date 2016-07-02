@@ -8,7 +8,7 @@ Get all character metadata:
 
 `/api/characters - // This will pull back stuff like the Id, Name, image urls, color themes from KH, etc.  No move, movement or attribute will be contained in this response.  At the very least, this allows consumers to get the Id of a character.`
 
-##### Character data model overview:
+##### Character data model overview
 
 - **id** - The Id of the character as it exists in the database
 - **style**- The short phrase or description of a character (e.g., King of the Koops).  Most of these have not been entered yet because they aren't web scrapable
