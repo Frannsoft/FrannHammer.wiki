@@ -16,7 +16,7 @@ This Id can then be used to get additional information.  Such as:
 
 `api/characters/{id}/movements`
 
-The response from this request will contain all of the movement data on the specific character with the {id} the consumer entered.  This type of data is the Run Speed, Fall Speed, Max Jumps, etc.  Think of the first table for a character on KuroganeHammer's website.
+The response from this request will contain all of the movement data on the specific character with the {id} the consumer entered.  This type of data is the Gravity, Run Speed, Fall Speed, Max Jumps, etc.  Think of the first table for a character on KuroganeHammer's website.
 
 Similarly, moves and character attributes can be retrieved this way:
 
