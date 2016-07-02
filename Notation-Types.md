@@ -1,4 +1,4 @@
-Notation types help map data types in the database for values.  It's entirely possible that the need for these will be phased out over time.  Right now, however they are useful in determining a data type since getting data from KuroganeHammer's site into a database involves a lot of strings.
+Notation types help map data types in the database for values.  It's entirely possible that the need for these will be phased out over time.  Right now however, they are useful in determining a data type since getting data from KuroganeHammer's site into a database involves a lot of strings.
 
 ##### Notation Type data model overview  
 
