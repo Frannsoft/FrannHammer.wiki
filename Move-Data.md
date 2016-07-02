@@ -23,6 +23,8 @@ Getting the move data for a specific character is a fairly common request.  To d
 - **characterName** - The name of the character who performs this move (most likely going away)
 - **thumbnailUrl** - The url of the thumbnail for the character who performs this move (most likely going away)
 
+(Credit for many of these definitions goes to KuroganeHammer.  For more terms go to the site [Glossary](http://kuroganehammer.com/Glossary).
+
 Think of the largest table on a character page on the KuroganeHammer web site.  This data is primarily representative of that table.
 
 However, we're not limited to just getting a character's moves.  Consumers can get move data of a specific name as well.  For example:
