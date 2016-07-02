@@ -1,0 +1,24 @@
+Remember, the [Live Docs](http://api.kuroganehammer.com/swagger/ui/index#/) will help you see this in action.
+
+Credit for all formulas goes to KuroganeHammer, SpaceJam and whoever else was involved in their discovery.
+
+[FrannHammer.Core](https://github.com/Frannsoft/FrannHammer/wiki/Core-API-Documentation#calculator) contains the code documentation of the Calculator types and abilities.
+
+What has been exposed to the Web Api so far is the ability to calculate the following:
+
+- [Rage](http://api.kuroganehammer.com/swagger/ui/index#!/Calculator/Calculator_PostRage)
+- [Vs Mode Knockback](http://api.kuroganehammer.com/swagger/ui/index#!/Calculator/Calculator_PostMoveVsKnockback)
+- [Shield Stun - Normal](http://api.kuroganehammer.com/swagger/ui/index#!/Calculator/Calculator_PostMoveShieldStunNormal)
+
+##### Rage
+
+Let's start with Rage as it is the most straightforward.  Rage requires an attacker percent in the request.
+
+/api/calculator/rage // - e.g., attacker's percent is at 100
+body:{"attackerPercent": 100}
+
+The response should be 1.0847826086956522.  NOTE: Swagger can populate the body based on the specified model and default data for you if you click inside the Model box on the right of the request.  It says "Click to set as parameter value" underneath.
+
+While this amount of decimal places may be extreme, we want to be PRECISE.
+
+(WIP)
