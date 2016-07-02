@@ -1,1 +1,1 @@
-### [Going Home?](https://github.com/Frannsoft/FrannHammer/wiki)
+### [Home Page](https://github.com/Frannsoft/FrannHammer/wiki)
