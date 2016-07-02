@@ -1,5 +1,3 @@
-### Move Data
-
 Remember, the [Live Docs](http://api.kuroganehammer.com/swagger/ui/index#/) will help you see this in action.
 
 Getting the move data for a specific character is a fairly common request.  To do so you'll need a to make a call like this:
