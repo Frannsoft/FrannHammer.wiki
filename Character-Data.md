@@ -1,5 +1,3 @@
-### Character Data
-
 Pulling back Character data is a cornerstone feature as it leads into the majority of other data.
 
 Lots of character specific information can be pulled back, such as movement, moves, attribute and metadata.  Here's how to do so.
