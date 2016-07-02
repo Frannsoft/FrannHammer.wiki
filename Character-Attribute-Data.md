@@ -38,7 +38,9 @@ The Ids returned from this request contain a list of the available types of char
 
 - **characterAttributeTypeId** - The Id of the character attribute type this specific character attribute is assigned to.  More info on CharacterAttributeTypes can be found above
 
-##### Character Attribute call results pertain to a specific column of a character attribute.  For example,
+##### Character Attribute call results pertain to a specific column of a character attribute.
+
+For example,
 
 Take a look at the [FallSpeed](http://kuroganehammer.com/Smash4/FallSpeed) page on KuroganeHammer's site.  Each column of this data is stored as a separate value in the Character Attribute table for the API.
 
