@@ -36,9 +36,9 @@ Let's say we want all of Fox's character attribute data.
 
 This request will give us all of the character attribute data for Fox.  Notice the value in the SmashAttributeTypeId key in the response.  This is the type of the character attribute data entry.  FallSpeed is 5, so right now if we want to filter out results to only FallSpeed we just look for results with this SmashAttributeTypeId in the language of our choice.
 
-How did we find out what each SmashAttributeTypeId corresponds to for character attributes?
+How did we find out what each SmashAttributeTypeId corresponds to for character attributes? 
 
-[/api/smashattributetypes](http://api.kuroganehammer.com/api/smashattributetypes)
+[/api/smashattributetypes](http://api.kuroganehammer.com/api/smashattributetypes).  More information on these can be found on this [Wiki page](https://github.com/Frannsoft/FrannHammer/wiki/Smash-Attribute-Types)
 
 The table as it exists on KuroganeHammer's site can be retrieved for character attributes as well.  We've been working with Fall Speed so let's get that data back.
 
