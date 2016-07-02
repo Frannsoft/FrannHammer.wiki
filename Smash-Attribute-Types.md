@@ -7,8 +7,11 @@ Smash Attribute Types consist of all the possible types of Sm4sh-based data.  Al
 ##### SmashAttributeType data model overview
 
 - **id** - The Id of the entry as it exists in the database
+
 - **name** - The name of the smash attribute type. E.g., AIRSPEED
+
 - **lastModified** - The datetime the entry was last changed
+
 
 Smash Attribute Types are important in relation to Character Attributes.  Each Character Attribute contains a smashattributetypeId value, which ties it back to a specific type.
 
