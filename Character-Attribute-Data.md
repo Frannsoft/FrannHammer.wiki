@@ -2,7 +2,7 @@ Remember, the [Live Docs](http://api.kuroganehammer.com/swagger/ui/index#/) will
 
 Stored Character Attribute data is representative of the data found in the Character Attribute section of the KuroganeHammer website.  More of this will be added eventually, but for now the attribute types can be found below.
 
-`[http://api.kuroganehammer.com/api/characterattributetypes](http://api.kuroganehammer.com/api/characterattributetypes)`
+[/api/characterattributetypes](http://api.kuroganehammer.com/api/characterattributetypes)
 
 The Ids returned from this request contain a list of the available types of character attributes.  Now, keep in mind how data is in a tabular format on KuroganeHammer.  
 
@@ -12,10 +12,21 @@ Take a look at the [FallSpeed](http://kuroganehammer.com/Smash4/FallSpeed) page 
 
 Let's say we want all of Fox's character attribute data.
 
-`[/api/characters/12/characterattributes](http://api.kuroganehammer.com/api/characters/12/characterattributes)`
+[/api/characters/12/characterattributes](http://api.kuroganehammer.com/api/characters/12/characterattributes)
 
 This request will give us all of the character attribute data for Fox.  Notice the value in the SmashAttributeTypeId key in the response.  This is the type of the character attribute data entry.  FallSpeed is 5, so right now if we want to filter out results to only FallSpeed we just look for results with this SmashAttributeTypeId in the language of our choice.
 
+How did we find out what each SmashAttributeTypeId corresponds to for character attributes?
+
+[/api/smashattributetypes](http://api.kuroganehammer.com/api/smashattributetypes)
+
+The table as it exists on KuroganeHammer's site can be retrieved for character attributes as well.  We've been working with Fall Speed so let's get that data back.
+
+[/api/smashattributetypes/5/characterattributes](http://api.kuroganehammer.com/api/smashattributetypes/5/characterattributes)
+
+This returns all of the character attribute formatted as it would look in a 'row' of the data on KuroganeHammer's web site.
+
+Basic documentation on the model of this data can be found [here](http://api.kuroganehammer.com/api/smashattributetypes/5/characterattributes).  Checking out the Swagger link we used above to retrieve it will help as well since it contains actual data.
 
 **NOTE**:  It should be mentioned that Character Attributes are one of the areas under most heavy construction in the API.  There are a great deal of features going to be implemented asap.  These include:
 
