@@ -22,6 +22,14 @@ This allows consumers to pull back the following types of data from the existing
 - Calculate Versus mode Knockback, Rage, Shield stun.
    - More options exist in the [Data.Core project](https://github.com/Frannsoft/FrannHammer/tree/master/KuroganeHammer.Data.Core/Calculations), I just haven't made public API calls for them yet.
    
+To see more details on these features, check out the wiki pages next:
+
+- [Character data](https://github.com/Frannsoft/FrannHammer/wiki/Character-Data)
+- Move Data
+- Movement Data
+- Character Attribute data
+- Calculator 
+- Extras
 
 The live docs (above) are a great place to see the full capability and how one can use it.
 
