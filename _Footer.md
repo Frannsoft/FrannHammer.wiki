@@ -1,0 +1,1 @@
+### [Going Home?](https://github.com/Frannsoft/FrannHammer/wiki)
