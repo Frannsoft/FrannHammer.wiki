@@ -26,7 +26,7 @@ To see more details on these features, check out the wiki pages next:
 
 - [Character data](https://github.com/Frannsoft/FrannHammer/wiki/Character-Data)
 - [Move Data](https://github.com/Frannsoft/FrannHammer/wiki/Move-Data)
-- Movement Data
+- [Movement Data](https://github.com/Frannsoft/FrannHammer/wiki/Movement-data)
 - Character Attribute data
 - Calculator 
 - Extras
