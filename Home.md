@@ -28,7 +28,7 @@ To see more details on these features, check out these wiki pages next:
 - [Move Data](https://github.com/Frannsoft/FrannHammer/wiki/Move-Data)
 - [Movement Data](https://github.com/Frannsoft/FrannHammer/wiki/Movement-data)
 - [Character Attribute Data](https://github.com/Frannsoft/FrannHammer/wiki/Character-Attribute-Data)
-- Calculator Functionality
+- [Calculator Functionality](https://github.com/Frannsoft/FrannHammer/wiki/Calculator-Functionality)
 
 The live docs (above) are a great place to see the full capability and how one can use it.
 
