@@ -14,5 +14,5 @@ Other queries revolving around movement data are being worked on and hopefully c
 
 - Sorting and Organizing data server-side
 - Get back movements of a specific type based on Id
-- Get back movements of a specific type based on a certain threshold (e.g., Only get Gravity > x moves)
+- Get back movements of a specific type based on a certain threshold (e.g., Only get Gravity > x movements)
 - Light-weight responses that include only the Id and perhaps the Value
