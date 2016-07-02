@@ -7,9 +7,13 @@ Stored Character Attribute data is representative of the data found in the Chara
 ##### Character Attribute Type data model overview
 
 - **id** - The id of this specific character attribute type
+
 - **name** - The name of this character attribute type.  This pertains to what would be seen in the column headers for the character attribute in question
+
 - **notation** - Will be deprecated soon
+
 - **notationId** - The Id of the [Notation type](https://github.com/Frannsoft/FrannHammer/wiki/Notation-Types)
+
 - **lastModified** - The datetime when this entry was last modified
 
 The Ids returned from this request contain a list of the available types of character attributes.  Now, keep in mind how data is in a tabular format on KuroganeHammer.  
@@ -17,13 +21,21 @@ The Ids returned from this request contain a list of the available types of char
 ##### Character Attribute data model overview
 
 - **id** - The Id of the character attribute entry as it exists in the database
+
 - **ownerId** - The Id of the character to which this character attribute pertains to
+
 - **rank** - The assigned rank of this character attribute with regards to others like it (Like the rankings of character attributes on the KuroganeHammer site)
+
 - **value** - The actual value of the character attribute in question
+
 - **name** - The name of the character attribute.  Remember this is not something like 'Fall Speed' this is an individual column header of overarching character attribute 'row'.  If you're on the fall speed KuroganeHammer page, this is (for example) Speed Increase.  More info on why this is the way it is below
+
 - **smashAttributeType** - Will be deprecated soon
+
 - **smashAttributeTypeId** - The Id of the [SmashAttributeType](https://github.com/Frannsoft/FrannHammer/wiki/Smash-Attribute-Types) this character attribute pertains to
+
 - **characterAttributeType** - Will be deprecated soon
+
 - **characterAttributeTypeId** - The Id of the character attribute type this specific character attribute is assigned to.  More info on CharacterAttributeTypes can be found above
 
 ##### Character Attribute call results pertain to a specific column of a character attribute.  For example,
