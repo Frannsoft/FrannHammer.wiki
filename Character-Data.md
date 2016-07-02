@@ -8,6 +8,16 @@ Get all character metadata:
 
 `/api/characters - // This will pull back stuff like the Id, Name, image urls, color themes from KH, etc.  No move, movement or attribute will be contained in this response.  At the very least, this allows consumers to get the Id of a character.`
 
+##### Character data model overview:
+
+- id - The Id of the character as it exists in the database
+- style - The short phrase or description of a character (e.g., King of the Koops).  Most of these have not been entered yet because they aren't web scrapable
+- mainImageUrl - The url to the image shown of a character on a character's page of KuroganeHammer's site
+- thumbnailUrl - The url to the image shown of a character on the roster page of KuroganeHammer's site
+- description - Short description about the character.  These have not been filled in yet
+- name - The character's name
+- lastModified - When the data for this character entry was last changed in the database
+
 The Id and details of a character can also be retrieved via:
 
 `/api/characters/name/{name} - //for example, {name} set to mario in the request will bring back mario specific character data.`
