@@ -4,6 +4,14 @@ Stored Character Attribute data is representative of the data found in the Chara
 
 [/api/characterattributetypes](http://api.kuroganehammer.com/api/characterattributetypes)
 
+##### Character Attribute Type data model overview
+
+- **id** - The id of this specific character attribute type
+- **name** - The name of this character attribute type.  This pertains to what would be seen in the column headers for the character attribute in question
+- **notation** - Will be deprecated soon.
+- **notationId** - The Id of the [Notation type](https://github.com/Frannsoft/FrannHammer/wiki/Notation-Types)
+- **lastModified** - The datetime when this entry was last modified
+
 The Ids returned from this request contain a list of the available types of character attributes.  Now, keep in mind how data is in a tabular format on KuroganeHammer.  
 
 ##### Character Attribute call results pertain to a specific column of a character attribute.  For example,
