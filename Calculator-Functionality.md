@@ -1,3 +1,5 @@
+### NOTE: As of 0.2.0 (now live) Calculator functionality is offline while it is being worked on.
+
 Remember, the [Live Docs](http://api.kuroganehammer.com/swagger/ui/index#/) will help you see this in action.
 
 Credit for all formulas goes to KuroganeHammer, SpaceJam and whoever else was involved in their discovery.
