@@ -13,7 +13,7 @@ This will hopefully alleviate some of the manual parsing of base damage data on 
 - **moveId** - The Id of the Move this base damage is referencing
 - **moveName** - The name of the Move this base damage is referencing 
 - **notes** - Most empty for now.  Will eventually consist of the special notes KH has added to some base damage data
-- **hitbox1-6** - Each of these is designed to store a separate (by '/' delimiter) Angle.  This is still being worked on, but hopefully it assists in parsing out some of the raw base damage data into usable chunks.  For example, for [Zero Suit Samus' Ftilt (angled up)](http://api.kuroganehammer.com/api/BaseDamages/2524), hitbox1 will hold 8, hitbox2 will hold 8 and hitbox3 will hold 6.5.  This is as of patch 1.1.6.
+- **hitbox1-6** - Each of these is designed to store a separate (by '/' delimiter) base damage.  This is still being worked on, but hopefully it assists in parsing out some of the raw base damage data into usable chunks.  For example, for [Zero Suit Samus' Ftilt (angled up)](http://api.kuroganehammer.com/api/BaseDamages/2524), hitbox1 will hold 8, hitbox2 will hold 8 and hitbox3 will hold 6.5.  This is as of patch 1.1.6.
 - **rawValue** - The raw value of the base damage as it exists on the KuroganeHammer site.  
 
 To Retrieve base damage information, the following calls are available:
