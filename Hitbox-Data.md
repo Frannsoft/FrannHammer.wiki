@@ -12,7 +12,7 @@ This will hopefully alleviate some of the manual parsing of hitbox data on the c
 - **ownerId** - The Id of the character who owns this hitbox information
 - **moveId** - The Id of the Move this Hitbox is referencing
 - **moveName** - The name of the Move this Hitbox is referencing 
-- **notes** - Most empty for now.  Will eventually consist of the special notes KH has added so some hitbox data
+- **notes** - Most empty for now.  Will eventually consist of the special notes KH has added to some hitbox data
 - **hitbox1-6** - Each of these is designed to store a separate (by comma delimiter) hitbox.  This is still being worked in, but hopefully it assists in parsing out some of the raw hitbox data into usable chunks.
 - **rawValue** - The raw value of the hitbox as it exists on the KuroganeHammer site.  
 
