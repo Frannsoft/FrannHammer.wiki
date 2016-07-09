@@ -1,20 +1,51 @@
-# KuroganeHammer.Data.Api
+# FrannHammer.Api
 
-The main API to be consumed.  More information and live help docs on this can be found at: http://admin.kuroganehammer.com/swagger
+<table>
+<tbody>
+<tr>
+<td><a href="#anglescontroller">AnglesController</a></td>
+<td><a href="#basedamagescontroller">BaseDamagesController</a></td>
+</tr>
+<tr>
+<td><a href="#calculatorcontroller">CalculatorController</a></td>
+<td><a href="#characterattributescontroller">CharacterAttributesController</a></td>
+</tr>
+<tr>
+<td><a href="#characterattributetypescontroller">CharacterAttributeTypesController</a></td>
+<td><a href="#characterscontroller">CharactersController</a></td>
+</tr>
+<tr>
+<td><a href="#hitboxescontroller">HitboxesController</a></td>
+<td><a href="#knockbackgrowthscontroller">KnockbackGrowthsController</a></td>
+</tr>
+<tr>
+<td><a href="#movementscontroller">MovementsController</a></td>
+<td><a href="#movescontroller">MovesController</a></td>
+</tr>
+<tr>
+<td><a href="#notationscontroller">NotationsController</a></td>
+<td><a href="#smashattributetypescontroller">SmashAttributeTypesController</a></td>
+</tr>
+<tr>
+<td><a href="#throwscontroller">ThrowsController</a></td>
+<td><a href="#throwtypescontroller">ThrowTypesController</a></td>
+</tr>
+</tbody>
+</table>
 
-### KuroganeHammer.Data.Api.Controllers.AccountController.ChangePassword(model)
+### FrannHammer.Api.Controllers.AccountController.ChangePassword(model)
 
 Change a user's password.
 
 | Name | Description |
 | ---- | ----------- |
-| model | *KuroganeHammer.Data.Api.Models.ChangePasswordBindingModel*<br> |
+| model | *FrannHammer.Models.ChangePasswordBindingModel*<br> |
 
 #### Returns
 
 
 
-### KuroganeHammer.Data.Api.Controllers.AccountController.GetUser(id)
+### FrannHammer.Api.Controllers.AccountController.GetUser(id)
 
 Get a specific user.
 
@@ -26,7 +57,7 @@ Get a specific user.
 
 
 
-### KuroganeHammer.Data.Api.Controllers.AccountController.GetUsers
+### FrannHammer.Api.Controllers.AccountController.GetUsers
 
 Get all users.
 
@@ -34,25 +65,165 @@ Get all users.
 
 
 
-### KuroganeHammer.Data.Api.Controllers.AccountController.Register(model)
+### FrannHammer.Api.Controllers.AccountController.Register(model)
 
 Register a brand new user.
 
 | Name | Description |
 | ---- | ----------- |
-| model | *KuroganeHammer.Data.Api.Models.RegisterBindingModel*<br> |
+| model | *FrannHammer.Models.RegisterBindingModel*<br> |
 
 #### Returns
 
 
 
-### KuroganeHammer.Data.Api.Controllers.AccountController.RemoveLogin(model)
+### FrannHammer.Api.Controllers.AccountController.RemoveLogin(model)
 
 Remove the ability for a user to login.
 
 | Name | Description |
 | ---- | ----------- |
-| model | *KuroganeHammer.Data.Api.Models.RemoveLoginBindingModel*<br> |
+| model | *FrannHammer.Models.RemoveLoginBindingModel*<br> |
+
+#### Returns
+
+
+
+
+## AnglesController
+
+Handles operations dealing with <a href="#frannhammer.models.angle">FrannHammer.Models.Angle</a>s.
+
+### Constructor(context)
+
+Create a new <a href="#anglescontroller">AnglesController</a> to interact with the server using a specific <a href="#frannhammer.api.models.iapplicationdbcontext">FrannHammer.Api.Models.IApplicationDbContext</a>
+
+| Name | Description |
+| ---- | ----------- |
+| context | *FrannHammer.Api.Models.IApplicationDbContext*<br> |
+
+### DeleteAngle(id)
+
+Delete a <a href="#frannhammer.models.angle">FrannHammer.Models.Angle</a>.
+
+| Name | Description |
+| ---- | ----------- |
+| id | *System.Int32*<br> |
+
+#### Returns
+
+
+
+### GetAngle(id)
+
+Get a specific <a href="#frannhammer.models.angledto">FrannHammer.Models.AngleDto</a>s details.
+
+| Name | Description |
+| ---- | ----------- |
+| id | *System.Int32*<br> |
+
+#### Returns
+
+
+
+### GetAngles
+
+Get all <a href="#frannhammer.models.angledto">FrannHammer.Models.AngleDto</a>s.
+
+#### Returns
+
+
+
+### PostAngle(dto)
+
+Create a new <a href="#frannhammer.models.angledto">FrannHammer.Models.AngleDto</a>.
+
+| Name | Description |
+| ---- | ----------- |
+| dto | *FrannHammer.Models.AngleDto*<br> |
+
+#### Returns
+
+
+
+### PutAngle(id, dto)
+
+Update a <a href="#frannhammer.models.angledto">FrannHammer.Models.AngleDto</a>.
+
+| Name | Description |
+| ---- | ----------- |
+| id | *System.Int32*<br> |
+| dto | *FrannHammer.Models.AngleDto*<br> |
+
+#### Returns
+
+
+
+
+## BaseDamagesController
+
+Handles operations dealing with <a href="#frannhammer.models.basedamage">FrannHammer.Models.BaseDamage</a>s.
+
+### Constructor(context)
+
+Create a new <a href="#basedamagescontroller">BaseDamagesController</a> to interact with the server using a specific <a href="#frannhammer.api.models.iapplicationdbcontext">FrannHammer.Api.Models.IApplicationDbContext</a>
+
+| Name | Description |
+| ---- | ----------- |
+| context | *FrannHammer.Api.Models.IApplicationDbContext*<br> |
+
+### DeleteBaseDamage(id)
+
+Delete a <a href="#frannhammer.models.basedamage">FrannHammer.Models.BaseDamage</a>.
+
+| Name | Description |
+| ---- | ----------- |
+| id | *System.Int32*<br> |
+
+#### Returns
+
+
+
+### GetBaseDamage(id)
+
+Get a specific <a href="#frannhammer.models.basedamagedto">FrannHammer.Models.BaseDamageDto</a>s details.
+
+| Name | Description |
+| ---- | ----------- |
+| id | *System.Int32*<br> |
+
+#### Returns
+
+
+
+### GetBaseDamages
+
+Get all <a href="#frannhammer.models.basedamagedto">FrannHammer.Models.BaseDamageDto</a>s.
+
+#### Returns
+
+
+
+### PostBaseDamage(dto)
+
+Create a new <a href="#frannhammer.models.basedamagedto">FrannHammer.Models.BaseDamageDto</a>.
+
+| Name | Description |
+| ---- | ----------- |
+| dto | *FrannHammer.Models.BaseDamageDto*<br> |
+
+#### Returns
+
+
+
+### PutBaseDamage(id, dto)
+
+Update a <a href="#frannhammer.models.basedamagedto">FrannHammer.Models.BaseDamageDto</a>.
+
+| Name | Description |
+| ---- | ----------- |
+| id | *System.Int32*<br> |
+| dto | *FrannHammer.Models.BaseDamageDto*<br> |
 
 #### Returns
 
@@ -63,70 +234,26 @@ Remove the ability for a user to login.
 
 Controller used for calculating data off of character attributes and properties such as moves.
 
-### Constructor
-
-Creates a <a href="#calculatorcontroller">CalculatorController</a> with the default <a href="#kuroganehammer.data.api.models.applicationdbcontext">KuroganeHammer.Data.Api.Models.ApplicationDbContext</a>.
-
 ### Constructor(context)
 
-Creates a <a href="#calculatorcontroller">CalculatorController</a> with the specified <a href="#kuroganehammer.data.api.models.applicationdbcontext">KuroganeHammer.Data.Api.Models.ApplicationDbContext</a>.
+Creates a <a href="#calculatorcontroller">CalculatorController</a> with the specified <a href="#frannhammer.api.models.applicationdbcontext">FrannHammer.Api.Models.ApplicationDbContext</a>.
 
 | Name | Description |
 | ---- | ----------- |
-| context | *KuroganeHammer.Data.Api.Models.ApplicationDbContext*<br> |
-
-### PostMoveShieldStunNormal(model)
-
-Calculate the Normal Shield stun of a specific character's move.
-
-| Name | Description |
-| ---- | ----------- |
-| model | *KuroganeHammer.Data.Api.Models.CalculatorMoveModel*<br> |
-
-#### Returns
-
-
-
-### PostMoveVsKnockback(model)
-
-Calculate Vs mode knockback of a specific character's move.
-
-| Name | Description |
-| ---- | ----------- |
-| model | *KuroganeHammer.Data.Api.Models.CalculatorMoveModel*<br> |
-
-#### Returns
-
-
-
-### PostRage(data)
-
-Calculate Rage based on passed in data.
-
-| Name | Description |
-| ---- | ----------- |
-| data | *KuroganeHammer.Data.Core.Calculations.RageProblemData*<br> |
-
-#### Returns
-
-
+| context | *FrannHammer.Api.Models.ApplicationDbContext*<br> |
 
 
 ## CharacterAttributesController
 
-Handles all individual <a href="#kuroganehammer.data.api.models.characterattribute">KuroganeHammer.Data.Api.Models.CharacterAttribute</a> operations.
+Handles all individual <a href="#frannhammer.models.characterattribute">FrannHammer.Models.CharacterAttribute</a> operations.
 
-### Constructor
+### Constructor(FrannHammer.Api.Models.ApplicationDbContext)
 
-Create a new <a href="#kuroganehammer.data.api.models.characterattribute">KuroganeHammer.Data.Api.Models.CharacterAttribute</a> controller to interact with the server.
-
-### Constructor(KuroganeHammer.Data.Api.Models.ApplicationDbContext)
-
-Create a new <a href="#kuroganehammer.data.api.models.characterattribute">KuroganeHammer.Data.Api.Models.CharacterAttribute</a> controller to interact with the server using a specific <a href="#kuroganehammer.data.api.models.applicationdbcontext">KuroganeHammer.Data.Api.Models.ApplicationDbContext</a>.
+Create a new <a href="#frannhammer.models.characterattribute">FrannHammer.Models.CharacterAttribute</a> controller to interact with the server using a specific <a href="#frannhammer.api.models.applicationdbcontext">FrannHammer.Api.Models.ApplicationDbContext</a>.
 
 ### DeleteCharacterAttribute(id)
 
-Delete a <a href="#kuroganehammer.data.api.models.characterattribute">KuroganeHammer.Data.Api.Models.CharacterAttribute</a>.
+Delete a <a href="#frannhammer.models.characterattribute">FrannHammer.Models.CharacterAttribute</a>.
 
 | Name | Description |
 | ---- | ----------- |
@@ -138,7 +265,7 @@ Delete a <a href="#kuroganehammer.data.api.models.characterattribute">KuroganeHa
 
 ### GetCharacterAttribute(id)
 
-Get a specific <a href="#kuroganehammer.data.api.models.characterattribute">KuroganeHammer.Data.Api.Models.CharacterAttribute</a> by its id.
+Get a specific <a href="#frannhammer.models.characterattribute">FrannHammer.Models.CharacterAttribute</a> by its id.
 
 | Name | Description |
 | ---- | ----------- |
@@ -150,32 +277,32 @@ Get a specific <a href="#kuroganehammer.data.api.models.characterattribute">Kuro
 
 ### GetCharacterAttributes
 
-Get all <a href="#kuroganehammer.data.api.models.characterattribute">KuroganeHammer.Data.Api.Models.CharacterAttribute</a>s.
+Get all <a href="#frannhammer.models.characterattribute">FrannHammer.Models.CharacterAttribute</a>s.
 
 #### Returns
 
 
 
-### PostCharacterAttribute(characterAttribute)
+### PostCharacterAttribute(dto)
 
-Create a new <a href="#kuroganehammer.data.api.models.characterattribute">KuroganeHammer.Data.Api.Models.CharacterAttribute</a>.
+Create a new <a href="#frannhammer.models.characterattribute">FrannHammer.Models.CharacterAttribute</a>.
 
 | Name | Description |
 | ---- | ----------- |
-| characterAttribute | *KuroganeHammer.Data.Api.Models.CharacterAttribute*<br> |
+| dto | *FrannHammer.Models.CharacterAttributeDto*<br> |
 
 #### Returns
 
 
 
-### PutCharacterAttribute(id, characterAttribute)
+### PutCharacterAttribute(id, dto)
 
-Update a <a href="#kuroganehammer.data.api.models.characterattribute">KuroganeHammer.Data.Api.Models.CharacterAttribute</a>
+Update a <a href="#frannhammer.models.characterattribute">FrannHammer.Models.CharacterAttribute</a>
 
 | Name | Description |
 | ---- | ----------- |
 | id | *System.Int32*<br> |
-| characterAttribute | *KuroganeHammer.Data.Api.Models.CharacterAttribute*<br> |
+| dto | *FrannHammer.Models.CharacterAttributeDto*<br> |
 
 #### Returns
 
@@ -184,23 +311,19 @@ Update a <a href="#kuroganehammer.data.api.models.characterattribute">KuroganeHa
 
 ## CharacterAttributeTypesController
 
-Handles the backing types of <a href="#kuroganehammer.data.api.models.characterattribute">KuroganeHammer.Data.Api.Models.CharacterAttribute</a>s.
-
-### Constructor
-
-Create a new <a href="#characterattributetypescontroller">CharacterAttributeTypesController</a>.
+Handles the backing types of <a href="#frannhammer.models.characterattribute">FrannHammer.Models.CharacterAttribute</a>s.
 
 ### Constructor(context)
 
-Create a new <a href="#characterattributetypescontroller">CharacterAttributeTypesController</a> using a specific <a href="#kuroganehammer.data.api.models.applicationdbcontext">KuroganeHammer.Data.Api.Models.ApplicationDbContext</a>.
+Create a new <a href="#characterattributetypescontroller">CharacterAttributeTypesController</a> using a specific <a href="#frannhammer.api.models.applicationdbcontext">FrannHammer.Api.Models.ApplicationDbContext</a>.
 
 | Name | Description |
 | ---- | ----------- |
-| context | *KuroganeHammer.Data.Api.Models.ApplicationDbContext*<br> |
+| context | *FrannHammer.Api.Models.ApplicationDbContext*<br> |
 
 ### DeleteCharacterAttributeType(id)
 
-Delete a <a href="#kuroganehammer.data.api.models.characterattributetype">KuroganeHammer.Data.Api.Models.CharacterAttributeType</a>.
+Delete a <a href="#frannhammer.models.characterattributetype">FrannHammer.Models.CharacterAttributeType</a>.
 
 | Name | Description |
 | ---- | ----------- |
@@ -212,7 +335,7 @@ Delete a <a href="#kuroganehammer.data.api.models.characterattributetype">Kuroga
 
 ### GetCharacterAttributeType(id)
 
-Get a specific <a href="#kuroganehammer.data.api.models.characterattributetype">KuroganeHammer.Data.Api.Models.CharacterAttributeType</a>s details.
+Get a specific <a href="#frannhammer.models.characterattributetype">FrannHammer.Models.CharacterAttributeType</a>s details.
 
 | Name | Description |
 | ---- | ----------- |
@@ -224,32 +347,32 @@ Get a specific <a href="#kuroganehammer.data.api.models.characterattributetype">
 
 ### GetCharacterAttributeTypes
 
-Get all of the <a href="#kuroganehammer.data.api.models.characterattributetype">KuroganeHammer.Data.Api.Models.CharacterAttributeType</a> details.
+Get all of the <a href="#frannhammer.models.characterattributetype">FrannHammer.Models.CharacterAttributeType</a> details.
 
 #### Returns
 
 
 
-### PostCharacterAttributeType(characterAttributeType)
+### PostCharacterAttributeType(dto)
 
-Create a new <a href="#kuroganehammer.data.api.models.characterattributetype">KuroganeHammer.Data.Api.Models.CharacterAttributeType</a>.
+Create a new <a href="#frannhammer.models.characterattributetype">FrannHammer.Models.CharacterAttributeType</a>.
 
 | Name | Description |
 | ---- | ----------- |
-| characterAttributeType | *KuroganeHammer.Data.Api.Models.CharacterAttributeType*<br> |
+| dto | *FrannHammer.Models.CharacterAttributeTypeDto*<br> |
 
 #### Returns
 
 
 
-### PutCharacterAttributeType(id, characterAttributeType)
+### PutCharacterAttributeType(id, dto)
 
-Update a <a href="#kuroganehammer.data.api.models.characterattributetype">KuroganeHammer.Data.Api.Models.CharacterAttributeType</a>.
+Update a <a href="#frannhammer.models.characterattributetype">FrannHammer.Models.CharacterAttributeType</a>.
 
 | Name | Description |
 | ---- | ----------- |
 | id | *System.Int32*<br> |
-| characterAttributeType | *KuroganeHammer.Data.Api.Models.CharacterAttributeType*<br> |
+| dto | *FrannHammer.Models.CharacterAttributeTypeDto*<br> |
 
 #### Returns
 
@@ -258,23 +381,19 @@ Update a <a href="#kuroganehammer.data.api.models.characterattributetype">Kuroga
 
 ## CharactersController
 
-Handles server operations dealing with <a href="#kuroganehammer.data.api.models.character">KuroganeHammer.Data.Api.Models.Character</a>s.
-
-### Constructor
-
-Create a new <a href="#characterscontroller">CharactersController</a> to interact with the server.
+Handles server operations dealing with <a href="#frannhammer.models.character">FrannHammer.Models.Character</a>s.
 
 ### Constructor(context)
 
-Create a new <a href="#characterscontroller">CharactersController</a> to interact with the server using a specific <a href="#kuroganehammer.data.api.models.applicationdbcontext">KuroganeHammer.Data.Api.Models.ApplicationDbContext</a>
+Create a new <a href="#characterscontroller">CharactersController</a> to interact with the server using a specific <a href="#frannhammer.api.models.applicationdbcontext">FrannHammer.Api.Models.ApplicationDbContext</a>
 
 | Name | Description |
 | ---- | ----------- |
-| context | *KuroganeHammer.Data.Api.Models.ApplicationDbContext*<br> |
+| context | *FrannHammer.Api.Models.IApplicationDbContext*<br> |
 
 ### DeleteCharacter(id)
 
-Delete a <a href="#kuroganehammer.data.api.models.character">KuroganeHammer.Data.Api.Models.Character</a>.
+Delete a <a href="#frannhammer.models.character">FrannHammer.Models.Character</a>.
 
 | Name | Description |
 | ---- | ----------- |
@@ -286,7 +405,79 @@ Delete a <a href="#kuroganehammer.data.api.models.character">KuroganeHammer.Data
 
 ### GetCharacter(id)
 
-Get a specific <a href="#kuroganehammer.data.api.models.character">KuroganeHammer.Data.Api.Models.Character</a>s details.
+Get a specific <a href="#frannhammer.models.characterdto">FrannHammer.Models.CharacterDto</a>s details.
+
+| Name | Description |
+| ---- | ----------- |
+| id | *System.Int32*<br> |
+
+#### Returns
+
+
+
+### GetCharacterAttributesForCharacter(id)
+
+Get all the <a href="#frannhammer.models.characterattribute">FrannHammer.Models.CharacterAttribute</a>s of a specific <a href="#frannhammer.models.character">FrannHammer.Models.Character</a>. These will be returned as <a href="#frannhammer.models.characterattributedto">FrannHammer.Models.CharacterAttributeDto</a>s.
+
+| Name | Description |
+| ---- | ----------- |
+| id | *System.Int32*<br> |
+
+#### Returns
+
+
+
+### GetCharacterByName(name)
+
+Get a specific <a href="#frannhammer.models.characterdto">FrannHammer.Models.CharacterDto</a>s details by their name.
+
+| Name | Description |
+| ---- | ----------- |
+| name | *System.String*<br> |
+
+#### Returns
+
+
+
+### GetCharacterMoveAngles(id)
+
+Get all the <a href="#frannhammer.models.angle">FrannHammer.Models.Angle</a>s of a specific <a href="#frannhammer.models.character">FrannHammer.Models.Character</a>'s moves.
+
+| Name | Description |
+| ---- | ----------- |
+| id | *System.Int32*<br> |
+
+#### Returns
+
+
+
+### GetCharacterMoveBaseDamages(id)
+
+Get all the <a href="#frannhammer.models.basedamage">FrannHammer.Models.BaseDamage</a>s of a specific <a href="#frannhammer.models.character">FrannHammer.Models.Character</a>'s moves.
+
+| Name | Description |
+| ---- | ----------- |
+| id | *System.Int32*<br> |
+
+#### Returns
+
+
+
+### GetCharacterMoveHitboxes(id)
+
+Get all the <a href="#frannhammer.models.hitbox">FrannHammer.Models.Hitbox</a>es of a specific <a href="#frannhammer.models.character">FrannHammer.Models.Character</a>'s moves.
+
+| Name | Description |
+| ---- | ----------- |
+| id | *System.Int32*<br> |
+
+#### Returns
+
+
+
+### GetCharacterMoveKnockbackGrowths(id)
+
+Get all the <a href="#frannhammer.models.knockbackgrowth">FrannHammer.Models.KnockbackGrowth</a>es of a specific <a href="#frannhammer.models.character">FrannHammer.Models.Character</a>'s moves.
 
 | Name | Description |
 | ---- | ----------- |
@@ -298,7 +489,7 @@ Get a specific <a href="#kuroganehammer.data.api.models.character">KuroganeHamme
 
 ### GetCharacters
 
-Get all of the <a href="#kuroganehammer.data.api.models.character">KuroganeHammer.Data.Api.Models.Character</a> details.
+Get all of the <a href="#frannhammer.models.characterdto">FrannHammer.Models.CharacterDto</a> details.
 
 #### Returns
 
@@ -306,7 +497,7 @@ Get all of the <a href="#kuroganehammer.data.api.models.character">KuroganeHamme
 
 ### GetMovementsForCharacter(id)
 
-Get all the <a href="#kuroganehammer.data.api.models.movement">KuroganeHammer.Data.Api.Models.Movement</a> data for a specific <a href="#kuroganehammer.data.api.models.character">KuroganeHammer.Data.Api.Models.Character</a>
+Get all the <a href="#frannhammer.models.movement">FrannHammer.Models.Movement</a> data for a specific <a href="#frannhammer.models.character">FrannHammer.Models.Character</a>
 
 | Name | Description |
 | ---- | ----------- |
@@ -318,7 +509,7 @@ Get all the <a href="#kuroganehammer.data.api.models.movement">KuroganeHammer.Da
 
 ### GetMovesForCharacter(id)
 
-Get all the <a href="#kuroganehammer.data.api.models.move">KuroganeHammer.Data.Api.Models.Move</a> data for a specific <a href="#kuroganehammer.data.api.models.character">KuroganeHammer.Data.Api.Models.Character</a>.
+Get all the <a href="#frannhammer.models.move">FrannHammer.Models.Move</a> data for a specific <a href="#frannhammer.models.character">FrannHammer.Models.Character</a>.
 
 | Name | Description |
 | ---- | ----------- |
@@ -328,34 +519,9 @@ Get all the <a href="#kuroganehammer.data.api.models.move">KuroganeHammer.Data.A
 
 
 
-### PostCharacter(character)
+### GetThrowsForCharacter(id)
 
-Create a new <a href="#kuroganehammer.data.api.models.character">KuroganeHammer.Data.Api.Models.Character</a>.
-
-| Name | Description |
-| ---- | ----------- |
-| character | *KuroganeHammer.Data.Api.Models.Character*<br> |
-
-#### Returns
-
-
-
-### PutCharacter(id, character)
-
-Update a <a href="#kuroganehammer.data.api.models.character">KuroganeHammer.Data.Api.Models.Character</a>.
-
-| Name | Description |
-| ---- | ----------- |
-| id | *System.Int32*<br> |
-| character | *KuroganeHammer.Data.Api.Models.Character*<br> |
-
-#### Returns
-
-
-
-### KuroganeHammer.Data.Api.Controllers.MovementsController.DeleteMovement(id)
-
-Delete a <a href="#kuroganehammer.data.api.models.movement">KuroganeHammer.Data.Api.Models.Movement</a>.
+Get all the <a href="#frannhammer.models.throw">FrannHammer.Models.Throw</a>s for the specific <a href="#frannhammer.models.character">FrannHammer.Models.Character</a>.
 
 | Name | Description |
 | ---- | ----------- |
@@ -365,9 +531,47 @@ Delete a <a href="#kuroganehammer.data.api.models.movement">KuroganeHammer.Data.
 
 
 
-### KuroganeHammer.Data.Api.Controllers.MovementsController.GetMovement(id)
+### PostCharacter(dto)
 
-Get a specific <a href="#kuroganehammer.data.api.dtos.movementdto">KuroganeHammer.Data.Api.DTOs.MovementDto</a>.
+Create a new <a href="#frannhammer.models.characterdto">FrannHammer.Models.CharacterDto</a>.
+
+| Name | Description |
+| ---- | ----------- |
+| dto | *FrannHammer.Models.CharacterDto*<br> |
+
+#### Returns
+
+
+
+### PutCharacter(id, dto)
+
+Update a <a href="#frannhammer.models.characterdto">FrannHammer.Models.CharacterDto</a>.
+
+| Name | Description |
+| ---- | ----------- |
+| id | *System.Int32*<br> |
+| dto | *FrannHammer.Models.CharacterDto*<br> |
+
+#### Returns
+
+
+
+
+## HitboxesController
+
+Handles operations dealing with <a href="#frannhammer.models.hitbox">FrannHammer.Models.Hitbox</a>s.
+
+### Constructor(context)
+
+Create a new <a href="#hitboxescontroller">HitboxesController</a> to interact with the server using a specific <a href="#frannhammer.api.models.iapplicationdbcontext">FrannHammer.Api.Models.IApplicationDbContext</a>
+
+| Name | Description |
+| ---- | ----------- |
+| context | *FrannHammer.Api.Models.IApplicationDbContext*<br> |
+
+### DeleteHitbox(id)
+
+Delete a <a href="#frannhammer.models.hitbox">FrannHammer.Models.Hitbox</a>.
 
 | Name | Description |
 | ---- | ----------- |
@@ -377,13 +581,153 @@ Get a specific <a href="#kuroganehammer.data.api.dtos.movementdto">KuroganeHamme
 
 
 
-### KuroganeHammer.Data.Api.Controllers.MovementsController.GetMovements
+### GetHitbox(id)
 
-Get all movement data.
+Get a specific <a href="#frannhammer.models.hitboxdto">FrannHammer.Models.HitboxDto</a>s details.
 
-### KuroganeHammer.Data.Api.Controllers.MovementsController.GetMovementsByName(name)
+| Name | Description |
+| ---- | ----------- |
+| id | *System.Int32*<br> |
 
-Get all of the <a href="#kuroganehammer.data.api.dtos.movementdto">KuroganeHammer.Data.Api.DTOs.MovementDto</a> data that is a specific name.
+#### Returns
+
+
+
+### GetHitboxes
+
+Get all <a href="#frannhammer.models.hitboxdto">FrannHammer.Models.HitboxDto</a>s.
+
+#### Returns
+
+
+
+### PostHitbox(dto)
+
+Create a new <a href="#frannhammer.models.hitboxdto">FrannHammer.Models.HitboxDto</a>.
+
+| Name | Description |
+| ---- | ----------- |
+| dto | *FrannHammer.Models.HitboxDto*<br> |
+
+#### Returns
+
+
+
+### PutHitbox(id, dto)
+
+Update a <a href="#frannhammer.models.hitboxdto">FrannHammer.Models.HitboxDto</a>.
+
+| Name | Description |
+| ---- | ----------- |
+| id | *System.Int32*<br> |
+| dto | *FrannHammer.Models.HitboxDto*<br> |
+
+#### Returns
+
+
+
+
+## KnockbackGrowthsController
+
+Handles operations dealing with <a href="#frannhammer.models.knockbackgrowth">FrannHammer.Models.KnockbackGrowth</a>s.
+
+### Constructor(context)
+
+Create a new <a href="#knockbackgrowthscontroller">KnockbackGrowthsController</a> to interact with the server using a specific <a href="#frannhammer.api.models.iapplicationdbcontext">FrannHammer.Api.Models.IApplicationDbContext</a>
+
+| Name | Description |
+| ---- | ----------- |
+| context | *FrannHammer.Api.Models.IApplicationDbContext*<br> |
+
+### DeleteKnockbackGrowth(id)
+
+Delete a <a href="#frannhammer.models.knockbackgrowth">FrannHammer.Models.KnockbackGrowth</a>.
+
+| Name | Description |
+| ---- | ----------- |
+| id | *System.Int32*<br> |
+
+#### Returns
+
+
+
+### GetKnockbackGrowth(id)
+
+Get a specific <a href="#frannhammer.models.knockbackgrowthdto">FrannHammer.Models.KnockbackGrowthDto</a>s details.
+
+| Name | Description |
+| ---- | ----------- |
+| id | *System.Int32*<br> |
+
+#### Returns
+
+
+
+### GetKnockbackGrowths
+
+Get all <a href="#frannhammer.models.knockbackgrowthdto">FrannHammer.Models.KnockbackGrowthDto</a>s.
+
+#### Returns
+
+
+
+### PostKnockbackGrowth(dto)
+
+Create a new <a href="#frannhammer.models.knockbackgrowthdto">FrannHammer.Models.KnockbackGrowthDto</a>.
+
+| Name | Description |
+| ---- | ----------- |
+| dto | *FrannHammer.Models.KnockbackGrowthDto*<br> |
+
+#### Returns
+
+
+
+### PutKnockbackGrowth(id, dto)
+
+Update a <a href="#frannhammer.models.knockbackgrowthdto">FrannHammer.Models.KnockbackGrowthDto</a>.
+
+| Name | Description |
+| ---- | ----------- |
+| id | *System.Int32*<br> |
+| dto | *FrannHammer.Models.KnockbackGrowthDto*<br> |
+
+#### Returns
+
+
+
+
+## MovementsController
+
+Handles server operations dealing with <a href="#frannhammer.models.movement">FrannHammer.Models.Movement</a>s.
+
+### DeleteMovement(id)
+
+Delete a <a href="#frannhammer.models.movement">FrannHammer.Models.Movement</a>.
+
+| Name | Description |
+| ---- | ----------- |
+| id | *System.Int32*<br> |
+
+#### Returns
+
+
+
+### GetMovement(id)
+
+Get a specific <a href="#frannhammer.models.movement">FrannHammer.Models.Movement</a>.
+
+| Name | Description |
+| ---- | ----------- |
+| id | *System.Int32*<br> |
+
+#### Returns
+
+
+
+### GetMovementsByName(name)
+
+Get all of the <a href="#frannhammer.models.movement">FrannHammer.Models.Movement</a> data that is a specific name.
 
 | Name | Description |
 | ---- | ----------- |
@@ -393,46 +737,39 @@ Get all of the <a href="#kuroganehammer.data.api.dtos.movementdto">KuroganeHamme
 
 
 
-### KuroganeHammer.Data.Api.Controllers.MovementsController.PostMovement(movement)
+### PostMovement(dto)
 
-Create a new <a href="#kuroganehammer.data.api.models.movement">KuroganeHammer.Data.Api.Models.Movement</a>.
+Create a new <a href="#frannhammer.models.movement">FrannHammer.Models.Movement</a>.
 
 | Name | Description |
 | ---- | ----------- |
-| movement | *KuroganeHammer.Data.Api.Models.Movement*<br> |
+| dto | *FrannHammer.Models.MovementDto*<br> |
 
 #### Returns
 
 
 
-### KuroganeHammer.Data.Api.Controllers.MovementsController.PutMovement(id, movement)
+### PutMovement(id, dto)
 
-Update a specific <a href="#kuroganehammer.data.api.models.movement">KuroganeHammer.Data.Api.Models.Movement</a>.
-
-| Name | Description |
-| ---- | ----------- |
-| id | *System.Int32*<br> |
-| movement | *KuroganeHammer.Data.Api.Models.Movement*<br> |
-
-#### Returns
-
-
-
-### KuroganeHammer.Data.Api.Controllers.MovesController.DeleteMove(id)
-
-Delete a <a href="#kuroganehammer.data.api.models.move">KuroganeHammer.Data.Api.Models.Move</a>.
+Update a specific <a href="#frannhammer.models.movement">FrannHammer.Models.Movement</a>.
 
 | Name | Description |
 | ---- | ----------- |
 | id | *System.Int32*<br> |
+| dto | *FrannHammer.Models.MovementDto*<br> |
 
 #### Returns
 
 
 
-### KuroganeHammer.Data.Api.Controllers.MovesController.GetMove(id)
 
-Get a specific <a href="#kuroganehammer.data.api.dtos.movedto">KuroganeHammer.Data.Api.DTOs.MoveDto</a>.
+## MovesController
+
+Handles server operations dealing with <a href="#frannhammer.models.move">FrannHammer.Models.Move</a>s.
+
+### DeleteMove(id)
+
+Delete a <a href="#frannhammer.models.move">FrannHammer.Models.Move</a>.
 
 | Name | Description |
 | ---- | ----------- |
@@ -442,15 +779,19 @@ Get a specific <a href="#kuroganehammer.data.api.dtos.movedto">KuroganeHammer.Da
 
 
 
-### KuroganeHammer.Data.Api.Controllers.MovesController.GetMoves
+### GetMove(id)
 
-Get all moves. Not sure if this is sticking around.
+Get a specific <a href="#frannhammer.models.move">FrannHammer.Models.Move</a>.
+
+| Name | Description |
+| ---- | ----------- |
+| id | *System.Int32*<br> |
 
 #### Returns
 
 
 
-### KuroganeHammer.Data.Api.Controllers.MovesController.GetMovesByName(name)
+### GetMovesByName(name)
 
 Get all moves that have a specific name.
 
@@ -462,26 +803,26 @@ Get all moves that have a specific name.
 
 
 
-### KuroganeHammer.Data.Api.Controllers.MovesController.PostMove(move)
+### PostMove(dto)
 
-Create a new <a href="#kuroganehammer.data.api.models.move">KuroganeHammer.Data.Api.Models.Move</a>.
+Create a new <a href="#frannhammer.models.move">FrannHammer.Models.Move</a>.
 
 | Name | Description |
 | ---- | ----------- |
-| move | *KuroganeHammer.Data.Api.Models.Move*<br> |
+| dto | *FrannHammer.Models.MoveDto*<br> |
 
 #### Returns
 
 
 
-### KuroganeHammer.Data.Api.Controllers.MovesController.PutMove(id, move)
+### PutMove(id, dto)
 
-Update a <a href="#kuroganehammer.data.api.models.move">KuroganeHammer.Data.Api.Models.Move</a>.
+Update a <a href="#frannhammer.models.move">FrannHammer.Models.Move</a>.
 
 | Name | Description |
 | ---- | ----------- |
 | id | *System.Int32*<br> |
-| move | *KuroganeHammer.Data.Api.Models.Move*<br> |
+| dto | *FrannHammer.Models.MoveDto*<br> |
 
 #### Returns
 
@@ -490,23 +831,19 @@ Update a <a href="#kuroganehammer.data.api.models.move">KuroganeHammer.Data.Api.
 
 ## NotationsController
 
-Handles operations dealing with <a href="#kuroganehammer.data.api.models.notation">KuroganeHammer.Data.Api.Models.Notation</a>s.
-
-### Constructor
-
-Create a new <a href="#notationscontroller">NotationsController</a> to interact with the server.
+Handles operations dealing with <a href="#frannhammer.models.notation">FrannHammer.Models.Notation</a>s.
 
 ### Constructor(context)
 
-Create a new <a href="#notationscontroller">NotationsController</a> to interact with the server using a specific <a href="#kuroganehammer.data.api.models.applicationdbcontext">KuroganeHammer.Data.Api.Models.ApplicationDbContext</a>
+Create a new <a href="#notationscontroller">NotationsController</a> to interact with the server using a specific <a href="#frannhammer.api.models.applicationdbcontext">FrannHammer.Api.Models.ApplicationDbContext</a>
 
 | Name | Description |
 | ---- | ----------- |
-| context | *KuroganeHammer.Data.Api.Models.ApplicationDbContext*<br> |
+| context | *FrannHammer.Api.Models.ApplicationDbContext*<br> |
 
 ### DeleteNotation(id)
 
-Delete a <a href="#kuroganehammer.data.api.models.notation">KuroganeHammer.Data.Api.Models.Notation</a>.
+Delete a <a href="#frannhammer.models.notation">FrannHammer.Models.Notation</a>.
 
 | Name | Description |
 | ---- | ----------- |
@@ -518,7 +855,7 @@ Delete a <a href="#kuroganehammer.data.api.models.notation">KuroganeHammer.Data.
 
 ### GetNotation(id)
 
-Get a specific <a href="#kuroganehammer.data.api.models.notation">KuroganeHammer.Data.Api.Models.Notation</a>s details.
+Get a specific <a href="#frannhammer.models.notation">FrannHammer.Models.Notation</a>s details.
 
 | Name | Description |
 | ---- | ----------- |
@@ -530,7 +867,7 @@ Get a specific <a href="#kuroganehammer.data.api.models.notation">KuroganeHammer
 
 ### GetNotations
 
-Get all <a href="#kuroganehammer.data.api.models.notation">KuroganeHammer.Data.Api.Models.Notation</a>s.
+Get all <a href="#frannhammer.models.notation">FrannHammer.Models.Notation</a>s.
 
 #### Returns
 
@@ -538,11 +875,11 @@ Get all <a href="#kuroganehammer.data.api.models.notation">KuroganeHammer.Data.A
 
 ### PostNotation(notation)
 
-Create a new <a href="#kuroganehammer.data.api.models.notation">KuroganeHammer.Data.Api.Models.Notation</a>.
+Create a new <a href="#frannhammer.models.notation">FrannHammer.Models.Notation</a>.
 
 | Name | Description |
 | ---- | ----------- |
-| notation | *KuroganeHammer.Data.Api.Models.Notation*<br> |
+| notation | *FrannHammer.Models.Notation*<br> |
 
 #### Returns
 
@@ -550,36 +887,36 @@ Create a new <a href="#kuroganehammer.data.api.models.notation">KuroganeHammer.D
 
 ### PutNotation(id, notation)
 
-Update a <a href="#kuroganehammer.data.api.models.notation">KuroganeHammer.Data.Api.Models.Notation</a>.
+Update a <a href="#frannhammer.models.notation">FrannHammer.Models.Notation</a>.
 
 | Name | Description |
 | ---- | ----------- |
 | id | *System.Int32*<br> |
-| notation | *KuroganeHammer.Data.Api.Models.Notation*<br> |
+| notation | *FrannHammer.Models.Notation*<br> |
 
 #### Returns
 
 
 
-### KuroganeHammer.Data.Api.Controllers.RolesController.AddUserToRole(model)
+### FrannHammer.Api.Controllers.RolesController.AddUserToRole(model)
 
-Add a user to a role via <a href="#kuroganehammer.data.api.models.usertorolemodel">KuroganeHammer.Data.Api.Models.UserToRoleModel</a>.
+Add a user to a role via <a href="#frannhammer.models.usertorolemodel">FrannHammer.Models.UserToRoleModel</a>.
 
 | Name | Description |
 | ---- | ----------- |
-| model | *KuroganeHammer.Data.Api.Models.UserToRoleModel*<br> |
+| model | *FrannHammer.Models.UserToRoleModel*<br> |
 
 #### Returns
 
 
 
-### KuroganeHammer.Data.Api.Controllers.RolesController.RemoveUserFromRole(model)
+### FrannHammer.Api.Controllers.RolesController.RemoveUserFromRole(model)
 
-Removes a user from the role specified in the passed in <a href="#kuroganehammer.data.api.models.usertorolemodel">KuroganeHammer.Data.Api.Models.UserToRoleModel</a>.
+Removes a user from the role specified in the passed in <a href="#frannhammer.models.usertorolemodel">FrannHammer.Models.UserToRoleModel</a>.
 
 | Name | Description |
 | ---- | ----------- |
-| model | *KuroganeHammer.Data.Api.Models.UserToRoleModel*<br> |
+| model | *FrannHammer.Models.UserToRoleModel*<br> |
 
 #### Returns
 
@@ -588,11 +925,11 @@ Removes a user from the role specified in the passed in <a href="#kuroganehammer
 
 ## SmashAttributeTypesController
 
-Handles the more broad types that can be assigned to other metadata in the DB.
+Handles the more broad types that can be assigned to other metadata in the Db.
 
 ### DeleteSmashAttributeType(id)
 
-Delete an existing <a href="#kuroganehammer.data.api.models.smashattributetype">KuroganeHammer.Data.Api.Models.SmashAttributeType</a>.
+Delete an existing <a href="#frannhammer.models.smashattributetype">FrannHammer.Models.SmashAttributeType</a>.
 
 | Name | Description |
 | ---- | ----------- |
@@ -604,7 +941,7 @@ Delete an existing <a href="#kuroganehammer.data.api.models.smashattributetype">
 
 ### GetAllCharacterAttributeOfSmashAttributeType(id)
 
-Get back all of the <a href="#kuroganehammer.data.api.models.smashattributetype">KuroganeHammer.Data.Api.Models.SmashAttributeType</a>s of a specific id as <a href="#kuroganehammer.data.api.models.characterattribute">KuroganeHammer.Data.Api.Models.CharacterAttribute</a> objects. This call parses the returned <a href="#kuroganehammer.data.api.models.characterattribute">KuroganeHammer.Data.Api.Models.CharacterAttribute</a>s into <a href="#kuroganehammer.data.api.dtos.characterattributerowdto">KuroganeHammer.Data.Api.DTOs.CharacterAttributeRowDto</a>, similar to how they are displayed on KuroganeHammer.com.
+Get back all of the <a href="#frannhammer.models.smashattributetype">FrannHammer.Models.SmashAttributeType</a>s of a specific id as <a href="#frannhammer.models.characterattribute">FrannHammer.Models.CharacterAttribute</a> objects. This call parses the returned <a href="#frannhammer.models.characterattribute">FrannHammer.Models.CharacterAttribute</a>s into <a href="#frannhammer.models.dtos.characterattributerowdto">FrannHammer.Models.DTOs.CharacterAttributeRowDto</a>, similar to how they are displayed on KuroganeHammer.com.
 
 | Name | Description |
 | ---- | ----------- |
@@ -616,7 +953,7 @@ Get back all of the <a href="#kuroganehammer.data.api.models.smashattributetype"
 
 ### GetSmashAttributeType(id)
 
-Get a specific <a href="#kuroganehammer.data.api.models.smashattributetype">KuroganeHammer.Data.Api.Models.SmashAttributeType</a>.
+Get a specific <a href="#frannhammer.models.smashattributetype">FrannHammer.Models.SmashAttributeType</a>.
 
 | Name | Description |
 | ---- | ----------- |
@@ -628,83 +965,173 @@ Get a specific <a href="#kuroganehammer.data.api.models.smashattributetype">Kuro
 
 ### GetSmashAttributeTypes
 
-Get all of the stored <a href="#kuroganehammer.data.api.models.smashattributetype">KuroganeHammer.Data.Api.Models.SmashAttributeType</a>s.
+Get all of the stored <a href="#frannhammer.models.smashattributetype">FrannHammer.Models.SmashAttributeType</a>s.
 
 #### Returns
 
 
 
-### PostSmashAttributeType(smashAttributeType)
+### PostSmashAttributeType(dto)
 
-Create a new <a href="#kuroganehammer.data.api.models.smashattributetype">KuroganeHammer.Data.Api.Models.SmashAttributeType</a>.
+Create a new <a href="#frannhammer.models.smashattributetype">FrannHammer.Models.SmashAttributeType</a>.
 
 | Name | Description |
 | ---- | ----------- |
-| smashAttributeType | *KuroganeHammer.Data.Api.Models.SmashAttributeType*<br> |
+| dto | *FrannHammer.Models.SmashAttributeTypeDto*<br> |
 
 #### Returns
 
 
 
-### PutSmashAttributeType(id, smashAttributeType)
+### PutSmashAttributeType(id, dto)
 
-Update an existing <a href="#kuroganehammer.data.api.models.smashattributetype">KuroganeHammer.Data.Api.Models.SmashAttributeType</a>.
+Update an existing <a href="#frannhammer.models.smashattributetype">FrannHammer.Models.SmashAttributeType</a>.
 
 | Name | Description |
 | ---- | ----------- |
 | id | *System.Int32*<br> |
-| smashAttributeType | *KuroganeHammer.Data.Api.Models.SmashAttributeType*<br> |
+| dto | *FrannHammer.Models.SmashAttributeTypeDto*<br> |
 
 #### Returns
 
 
 
 
-## CharacterAttributeRowDto
+## ThrowsController
 
-Contains the concept of a 'row' of <a href="#kuroganehammer.data.api.models.characterattribute">KuroganeHammer.Data.Api.Models.CharacterAttribute</a> data. This is because each <a href="#kuroganehammer.data.api.models.characterattribute">KuroganeHammer.Data.Api.Models.CharacterAttribute</a> consists of a single attribute value rather than a row of attribute value that KH currently creates his attribute pages from. The way <a href="#kuroganehammer.data.api.models.characterattribute">KuroganeHammer.Data.Api.Models.CharacterAttribute</a>'s are stored in the DB means if the individual values brought back need to change in the future it's fairly straightforward to do so on the back and the frontend won't need to change as much (if at all).
+Handles operations dealing with <a href="#frannhammer.models.throw">FrannHammer.Models.Throw</a>s.
+
+### Constructor(context)
+
+Create a new <a href="#throwscontroller">ThrowsController</a> to interact with the server using a specific <a href="#frannhammer.api.models.iapplicationdbcontext">FrannHammer.Api.Models.IApplicationDbContext</a>
+
+| Name | Description |
+| ---- | ----------- |
+| context | *FrannHammer.Api.Models.IApplicationDbContext*<br> |
+
+### DeleteThrow(id)
+
+Delete a <a href="#frannhammer.models.throw">FrannHammer.Models.Throw</a>.
+
+| Name | Description |
+| ---- | ----------- |
+| id | *System.Int32*<br> |
+
+#### Returns
 
 
-## CalculatorMoveModel
 
-Model used for performing calculations on character moves.
+### GetThrow(id)
 
-### AttackerDamagePercent
+Get a specific <a href="#frannhammer.models.throwdto">FrannHammer.Models.ThrowDto</a>s details.
 
-The damage percent the attacker has.
+| Name | Description |
+| ---- | ----------- |
+| id | *System.Int32*<br> |
 
-### CrouchingModifier
+#### Returns
 
-Whether or not the target being hit is crouching or otherwise. More details on this found at: http://kuroganehammer.com/Smash4/Formulas.
 
-### ElectricModifier
 
-What type of attack is being performed. More details on this found at: http://kuroganehammer.com/Smash4/Formulas.
+### GetThrows
 
-### HitboxOption
+Get all <a href="#frannhammer.models.throwdto">FrannHammer.Models.ThrowDto</a>s.
 
-The specific hitbox frames for this moves. Since some moves have multiple frames with multiple hitboxes, specify which hitbox data should be used.
+#### Returns
 
-### Modifiers
 
-Whether or not the victim is doing something other than standing when hit. More details on this found at: http://kuroganehammer.com/Smash4/Formulas.
 
-### MoveId
+### PostThrow(dto)
 
-The Id of the Move in question.
+Create a new <a href="#frannhammer.models.throwdto">FrannHammer.Models.ThrowDto</a>.
 
-### ShieldAdvantageModifier
+| Name | Description |
+| ---- | ----------- |
+| dto | *FrannHammer.Models.ThrowDto*<br> |
 
-Shield advantage modifier based on normal or projectile. More details on this found at: http://kuroganehammer.com/Smash4/Formulas.
+#### Returns
 
-### StaleMoveNegationMultiplier
 
-The stale move negation level. More details on this found at: http://kuroganehammer.com/Smash4/Formulas. Default in no staleness on a move.
 
-### TargetWeight
+### PutThrow(id, dto)
 
-The weight of the target.
+Update a <a href="#frannhammer.models.throwdto">FrannHammer.Models.ThrowDto</a>.
 
-### VictimDamagePercent
+| Name | Description |
+| ---- | ----------- |
+| id | *System.Int32*<br> |
+| dto | *FrannHammer.Models.ThrowDto*<br> |
 
-The damage percent the target being hit has.
+#### Returns
+
+
+
+
+## ThrowTypesController
+
+Handles operations dealing with <a href="#frannhammer.models.throwtype">FrannHammer.Models.ThrowType</a>s.
+
+### Constructor(context)
+
+Create a new <a href="#throwtypescontroller">ThrowTypesController</a> to interact with the server using a specific <a href="#frannhammer.api.models.iapplicationdbcontext">FrannHammer.Api.Models.IApplicationDbContext</a>
+
+| Name | Description |
+| ---- | ----------- |
+| context | *FrannHammer.Api.Models.IApplicationDbContext*<br> |
+
+### DeleteThrowType(id)
+
+Delete a <a href="#frannhammer.models.throwtypedto">FrannHammer.Models.ThrowTypeDto</a>.
+
+| Name | Description |
+| ---- | ----------- |
+| id | *System.Int32*<br> |
+
+#### Returns
+
+
+
+### GetThrowType(id)
+
+Get a specific <a href="#frannhammer.models.throw">FrannHammer.Models.Throw</a>s details.
+
+| Name | Description |
+| ---- | ----------- |
+| id | *System.Int32*<br> |
+
+#### Returns
+
+
+
+### GetThrowTypes
+
+Get all <a href="#frannhammer.models.throw">FrannHammer.Models.Throw</a>s.
+
+#### Returns
+
+
+
+### PostThrowType(throwTypeDto)
+
+Create a new <a href="#frannhammer.models.throwtype">FrannHammer.Models.ThrowType</a>.
+
+| Name | Description |
+| ---- | ----------- |
+| throwTypeDto | *FrannHammer.Models.ThrowTypeDto*<br> |
+
+#### Returns
+
+
+
+### PutThrowType(id, throwType)
+
+Update a <a href="#frannhammer.models.throwtype">FrannHammer.Models.ThrowType</a>.
+
+| Name | Description |
+| ---- | ----------- |
+| id | *System.Int32*<br> |
+| throwType | *FrannHammer.Models.ThrowTypeDto*<br> |
+
+#### Returns
+
+
