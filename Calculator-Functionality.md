@@ -1,4 +1,5 @@
 ### NOTE: As of 0.2.0 (now live) Calculator functionality is offline while it is being worked on.
+(Below is documented for historical purposes).
 
 Credit for all formulas goes to KuroganeHammer, SpaceJam and whoever else was involved in their discovery.
 
