@@ -18,5 +18,5 @@ Get a specific throw:
 
 - **id** - The Id of the throw as it exists in the database
 - **moveId** - The Id of the Move this throw is stored as.  Using this will allow you to get additional data on this throw.
-- **throwTypeId** - The type of this throw.  See [ThrowTypes]() for more info
+- **throwTypeId** - The type of this throw.  See [ThrowTypes](https://github.com/Frannsoft/FrannHammer/wiki/Throw-Type-Data) for more info
 - **weightDependent** - Whether or not the throw is weight dependent
