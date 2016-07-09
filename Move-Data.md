@@ -8,7 +8,7 @@ Getting the move data for a specific character is a fairly common request.  To d
 
 - **hitboxActive** - Frames in which the hitbox of this move are active
 
-- **totalHitboxActiveLength**- This is most likely going away.  Was intended to calculate total hitbox active frames.  Is currently unpopulated
+*Deprecated* ~~- **totalHitboxActiveLength**- This is most likely going away.  Was intended to calculate total hitbox active frames.  Is currently unpopulated~~
 
 - **firstActionableFrame** - First frame on which you can perform another move. This will be the animation's end or the IASA frame if the move has one
 
