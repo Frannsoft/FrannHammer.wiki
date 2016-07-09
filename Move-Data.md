@@ -24,7 +24,7 @@ Getting the move data for a specific character is a fairly common request.  To d
 
 - **knockbackGrowth** - Knockback growth of the move
 
-- **moveType** - The type of the move.  Consists of Ground, Aerial and Special
+- **moveType** - The type of the move.  Consists of Aerial(0), Ground(1), Special(2) and Throw(3)
 
 - **name** - The name of the Move
 
