@@ -1,8 +1,17 @@
-# KuroganeHammer.Data.Core
+# FrannHammer.Core
 
-This is used internally by the Web Api, but can be consumed normally.  Contains all of the Core model classes for scraping the existing KH site as well as all calculator logic (mimicking the existing calculator app).
+<table>
+<tbody>
+<tr>
+<td><a href="#calculator">Calculator</a></td>
+<td><a href="#accountrequest">AccountRequest</a></td>
+</tr>
+<tr>
+<td><a href="#characterrequest">CharacterRequest</a></td>
+</tr>
+</tbody>
+</table>
 
-NOTE: Does not have the actual site-scraping logic.  That can be found in the .WebScraper project in this repo.
 
 ## Calculator
 
@@ -14,7 +23,7 @@ Returns the calculated grab duration frames.
 
 | Name | Description |
 | ---- | ----------- |
-| data | *KuroganeHammer.Data.Core.Calculations.GrabDurationProblemData*<br> |
+| data | *FrannHammer.Models.GrabDurationProblemData*<br> |
 
 #### Returns
 
@@ -26,7 +35,7 @@ Returns the calculated Hitlag.
 
 | Name | Description |
 | ---- | ----------- |
-| data | *KuroganeHammer.Data.Core.Calculations.HitlagProblemData*<br> |
+| data | *FrannHammer.Models.HitlagProblemData*<br> |
 
 #### Returns
 
@@ -50,7 +59,7 @@ Returns the calculated LedgeIntangibility.
 
 | Name | Description |
 | ---- | ----------- |
-| data | *KuroganeHammer.Data.Core.Calculations.LedgeIntangiblityProblemData*<br> |
+| data | *FrannHammer.Models.LedgeIntangiblityProblemData*<br> |
 
 #### Returns
 
@@ -62,7 +71,7 @@ Returns the calculated Pikmin grab durations frames.
 
 | Name | Description |
 | ---- | ----------- |
-| data | *KuroganeHammer.Data.Core.Calculations.PikminGrabDurationProblemData*<br> |
+| data | *FrannHammer.Models.PikminGrabDurationProblemData*<br> |
 
 #### Returns
 
@@ -74,7 +83,7 @@ Returns the calculated rage.
 
 | Name | Description |
 | ---- | ----------- |
-| data | *KuroganeHammer.Data.Core.Calculations.RageProblemData*<br> |
+| data | *FrannHammer.Models.RageProblemData*<br> |
 
 #### Returns
 
@@ -86,7 +95,7 @@ Returns the calculated shield advantage.
 
 | Name | Description |
 | ---- | ----------- |
-| data | *KuroganeHammer.Data.Core.Calculations.ShieldAdvantageProblemData*<br> |
+| data | *FrannHammer.Models.ShieldAdvantageProblemData*<br> |
 
 #### Returns
 
@@ -146,7 +155,7 @@ Returns the calculated Smash charge frames.
 
 | Name | Description |
 | ---- | ----------- |
-| data | *KuroganeHammer.Data.Core.Calculations.SmashChargeProblemData*<br> |
+| data | *FrannHammer.Models.SmashChargeProblemData*<br> |
 
 #### Returns
 
@@ -158,7 +167,7 @@ Returns the knockback as if in training mode.
 
 | Name | Description |
 | ---- | ----------- |
-| data | *KuroganeHammer.Data.Core.Calculations.TrainingModeKnockbackProblemData*<br> |
+| data | *FrannHammer.Models.TrainingModeKnockbackProblemData*<br> |
 
 #### Returns
 
@@ -170,207 +179,18 @@ Returns the knockback as if in versus mode.
 
 | Name | Description |
 | ---- | ----------- |
-| data | *KuroganeHammer.Data.Core.Calculations.VersusModeKnockbackProblemData*<br> |
+| data | *FrannHammer.Models.VersusModeKnockbackProblemData*<br> |
 
 #### Returns
 
 
 
 
-## ControllerInput
+## AccountRequest
 
-ControllerInput used. Typically used with mashing out or determining grab duration.
+Assists with creating calls to the Account API methods.
 
-### Button
 
-Using buttons = 14.3
+## CharacterRequest
 
-### LStick
-
-Using the Left stick = 8.0
-
-
-## CrouchingModifier
-
-Whether or not the attacker is crouching. Might be able to be a bool in the future.
-
-### Crouching
-
-Is Crouching = 0.67
-
-### NotCrouching
-
-Is not crouching = 1.0
-
-
-## ElectricModifier
-
-Whether or not the attack is electric. Depending on whether or not more factors come out for this in the future it can be a bool instead.
-
-### ElectricAttack
-
-An electric attack = 1.5
-
-### NormalAttack
-
-A normal, non-elemental attack = 1.0
-
-
-## HitboxOptions
-
-Determines which hitbox is having data resolved in the equation. Really important at the public request level in the api. Otherwise it would be nightmare to act on all of them.
-
-### Fifth
-
-Fifth hitbox
-
-### First
-
-First hitbox.
-
-### Fourth
-
-Fourth hitbox
-
-### Second
-
-Second hitbox
-
-### Third
-
-Third hitbox
-
-
-## ModifierHelper
-
-Small helper class to get the <a href="#modifiervalueattribute">ModifierValueAttribute</a> data from an <a href="#system.enum">System.Enum</a>.
-
-### GetModifierValue(modifier)
-
-Get the value of the <a href="#modifiervalueattribute">ModifierValueAttribute</a> if it exists.
-
-| Name | Description |
-| ---- | ----------- |
-| modifier | *System.Enum*<br> |
-
-#### Returns
-
-
-
-
-## Modifiers
-
-What the attack victim is doing when hit.
-
-### ChargingSmash
-
-Charging a smash attack = 1.2
-
-### CrouchCancelling
-
-Crouching = 0.85
-
-### GroundedMeteor
-
-Grounded Meteor = 0.8
-
-### Standing
-
-Just standing = 1.0
-
-
-## ModifierValueAttribute
-
-Used to contain the actual value being used in the Core enum modifiers.
-
-### Constructor(value)
-
-Create a new <a href="#modifiervalueattribute">ModifierValueAttribute</a> using the passed in value.
-
-| Name | Description |
-| ---- | ----------- |
-| value | *System.Double*<br> |
-
-### Value
-
-The value of the modifier used in calculations.
-
-
-## PikminGrabControllerInput
-
-Controller input used when dealing with Pikmin grab duration.
-
-### Button
-
-Using buttons = 12.5
-
-### LStick
-
-Left stick = 7.0
-
-
-## ShieldAdvantageModifier
-
-The type of shield advantage.
-
-### ProjectileNotHitlag
-
-From projectile.
-
-### Regular
-
-Default.
-
-
-## SmashChargeModifier
-
-The smash charge modifier. Default is for holding a standard charge smash rather than no charge smash.
-
-### Default
-
-Default = 150.
-
-### MegamanFSmash
-
-Megaman's forward smash = 86.
-
-
-## StaleMoveNegationMultipler
-
-The staleness of a move. The higher the level the more stale the move is.
-
-### S1
-
-S1 = 8.0
-
-### S2
-
-S2 = 7.594
-
-### S3
-
-S3 = 6.782
-
-### S4
-
-S4 = 6.028
-
-### S5
-
-S5 = 5.274
-
-### S6
-
-S6 = 4.462
-
-### S7
-
-S7 = 3.766
-
-### S8
-
-S8 = 2.954
-
-### S9
-
-S9 = 2.2
+Assists with creating Character API methods.
