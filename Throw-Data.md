@@ -14,7 +14,7 @@ Get a specific throw:
 
 `/api/throws/{id}`
 
-##### Character data model overview
+##### Throw data model overview
 
 - **id** - The Id of the throw as it exists in the database
 - **moveId** - The Id of the Move this throw is stored as.  Using this will allow you to get additional data on this throw.
