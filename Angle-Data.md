@@ -13,7 +13,7 @@ This will hopefully alleviate some of the manual parsing of Angle data on the cl
 - **moveId** - The Id of the Move this Angle is referencing
 - **moveName** - The name of the Move this Angle is referencing 
 - **notes** - Most empty for now.  Will eventually consist of the special notes KH has added to some Angle data
-- **hitbox1-6** - Each of these is designed to store a separate (by '/' delimiter) Angle.  This is still being worked on, but hopefully it assists in parsing out some of the raw Angle data into usable chunks.  For example, for [Bowser's Jab 1](http://api.kuroganehammer.com/api/Characters/2/angles), hitbox1 will hold 30, hitbox2 will hold 50 and hitbox3 will hold 85.
+- **hitbox1-6** - Each of these is designed to store a separate (by '/' delimiter) Angle.  This is still being worked on, but hopefully it assists in parsing out some of the raw Angle data into usable chunks.  For example, for [Bowser's Jab 1](http://api.kuroganehammer.com/api/Angles/61), hitbox1 will hold 30, hitbox2 will hold 50 and hitbox3 will hold 85.  This is as of patch 1.1.6.
 - **rawValue** - The raw value of the Angle as it exists on the KuroganeHammer site.  
 
 To Retrieve Angle information, the following calls are available:
