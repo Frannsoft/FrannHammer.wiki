@@ -49,9 +49,17 @@ However, we're not limited to just getting a character's moves.  Consumers can g
 
 Now all of the Jab 1 frame data stored can be checked out at once.  Names of moves are stored as they appear on the KuroganeHammer website so if you're looking to compare a move, check there to get the name.
 
+Specific portions of move data can be retrieved in a less raw format.  For example, say you want to pull back all of greninja's moves `api/characters/16/moves`.  In this response you'll have a MoveId for each move.  Now you want the parsed angles of hit 1 of his bair.  This can be retrieved via `api/moves/865/angles`.  The following move attributes currently support this:
+
+- Angles `api/moves/{id}/angles`
+- Base Damage `api/moves/{id}/basedamages`
+- Hitboxes `api/moves/{id}/hitboxes`
+- Knockback Growth `api/moves/{id}/knockbackgrowths`
+
+Base Knockback and Set Knockback are [on the way](https://github.com/Frannsoft/FrannHammer/issues/69), but they are a bit more difficult to parse when reading data from the existing KuroganeHammer site.
+
 Other calls coming soon:
 
-- Get moves by other column values such as Base Damage, Knockback Growth, Angle, move type etc.
 - Specify how to sort moves on the server prior to returning them
 - Trimmed down calls for lighter-weight querying
 
