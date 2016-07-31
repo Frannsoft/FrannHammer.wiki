@@ -55,13 +55,10 @@ Specific portions of move data can be retrieved in a less raw format.  For examp
 - Base Damage `api/moves/{id}/basedamages`
 - Hitboxes `api/moves/{id}/hitboxes`
 - Knockback Growth `api/moves/{id}/knockbackgrowths`
+- Base Knockbacks `api/moves/{id}/baseknockbacks`
+- Set Knockbacks `api/moves/{id}/setknockbacks`
 
-Base Knockback and Set Knockback are [on the way](https://github.com/Frannsoft/FrannHammer/issues/69), but they are a bit more difficult to parse when reading data from the existing KuroganeHammer site.
-
-Other calls coming soon:
-
-- Specify how to sort moves on the server prior to returning them
-- Trimmed down calls for lighter-weight querying
+All of the above calls support [custom response bodies](https://github.com/Frannsoft/FrannHammer/wiki/Custom-tailored-response-body)
 
 
 
