@@ -13,7 +13,7 @@ This will hopefully alleviate some of the manual parsing of this data on the cli
 - **moveId** - The Id of the Move this knockback growth is referencing
 - **moveName** - The name of the Move this knockback growth is referencing 
 - **notes** - Most empty for now.  Will eventually consist of the special notes KH has added to some knockback growth data
-- **hitbox1-6** - Each of these is designed to store a separate (by '/' delimiter) knockback growth entry.  This is still being worked on, but hopefully it assists in parsing out some of the raw knockback growth data into usable chunks.  For example, for [Zelda's Bair](http://api.kuroganehammer.com/api/knockbackgrowths/2505), hitbox1 will hold 96, hitbox2 will hold 80, hitbox3 will hold 80 and hitbox4 will hold 96.  This is as of patch 1.1.6.
+- **hitbox1-6** - Each of these is designed to store a separate (by '/' delimiter) knockback growth entry.  This is still being worked on, but hopefully it assists in parsing out some of the raw knockback growth data into usable chunks.  For example, for [Zelda's Bair](http://api.kuroganehammer.com/api/knockbackgrowths/2503), hitbox1 will hold 96, hitbox2 will hold 80, hitbox3 will hold 80 and hitbox4 will hold 96.  This is as of patch 1.1.6.
 - **rawValue** - The raw value of the knockback growth as it exists on the KuroganeHammer site.  
 
 To Retrieve knockback growth information, the following calls are available:
