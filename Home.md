@@ -31,6 +31,7 @@ To see more details on these features, check out these wiki pages:
 - [Base Damage Data](https://github.com/Frannsoft/FrannHammer/wiki/Base-Damage-Data)
 - [Hitbox Data](https://github.com/Frannsoft/FrannHammer/wiki/Hitbox-Data)
 - [Knockback Growth Data](https://github.com/Frannsoft/FrannHammer/wiki/Knockback-Growth-Data)
+- [Base/Set Knockback Data](https://github.com/Frannsoft/FrannHammer/wiki/Base-and-Set-Knockback-Data)
 - [Throw Data](https://github.com/Frannsoft/FrannHammer/wiki/Throw-Data)
 
 #### Documentation
