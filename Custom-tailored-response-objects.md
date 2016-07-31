@@ -1,6 +1,6 @@
 ### How to form your own response body based on the default model 
 
-By default, all GET requests will return the listed DTO as a response object (listed on the Swagger docs).  The object will contain all fields present on the model type.  Consumers who do not necessarily need all of the data in the default response object can list the specific fields they care about in the request url.  This should help with response sizes and ensuring responses are as light as possible for consumers.
+By default, all GET requests will return the listed DTO in the response body (listed on the Swagger docs).  The body will contain all fields present on the model type.  Consumers who do not necessarily need all of the data in the default response body can list the specific fields they care about in the request url.  This should help with response sizes and ensure responses are as light as possible for consumers.
 
 _NOTE: This currently works with all GET requests._
 
