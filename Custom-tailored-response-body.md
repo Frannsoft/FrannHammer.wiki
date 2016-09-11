@@ -31,7 +31,8 @@ Now our response body is:
 
 _NOTE: Notice how there are no spaces in-between the comma-separated fields._
 
-**Specifying no fields will return the default object and fields that do not exist on the response model type will simply not be included.**
+**Specifying no fields will return the default object**
+**Fields that do not exist on the response model type will simply not be included.**
 
 The available fields for each request can be found in the model schema details on the Swagger docs pages.  For example, here's the [link](http://api.kuroganehammer.com/swagger/ui/index#!/Characters/Characters_GetCharacterByName) to `api/characters/name/{name}`
 
