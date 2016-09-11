@@ -27,6 +27,8 @@ The Id and details of a character can also be retrieved via:
 
 `/api/characters/name/{name} - //for example, {name} set to mario in the request will bring back mario specific character data.`
 
+***
+
 Lots of character specific information can be pulled back, such as movement, moves, attribute and metadata.  Here's how to do so.
 
 The character Id can then be used to get additional information.  Such as:
