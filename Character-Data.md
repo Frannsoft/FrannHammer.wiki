@@ -1,7 +1,5 @@
 Pulling back Character data is a cornerstone feature as it leads into the majority of other data. **This is great place to start if you are looking to figure out the basics of the API.**
 
-Lots of character specific information can be pulled back, such as movement, moves, attribute and metadata.  Here's how to do so.
-
 Remember, the [Live Docs](http://api.kuroganehammer.com/swagger/ui/index#/) will help you see this in action:
 
 Get all character metadata:
@@ -29,7 +27,9 @@ The Id and details of a character can also be retrieved via:
 
 `/api/characters/name/{name} - //for example, {name} set to mario in the request will bring back mario specific character data.`
 
-This Id can then be used to get additional information.  Such as:
+Lots of character specific information can be pulled back, such as movement, moves, attribute and metadata.  Here's how to do so.
+
+The character Id can then be used to get additional information.  Such as:
 
 `api/characters/{id}/movements`
 
