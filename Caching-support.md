@@ -8,13 +8,13 @@ When creating a request to send to the server that you have sent before add the 
 
 The server will receive your request, evaluate the ETag and see if it matches or is different than the one stored previously.  If it is indeed different the full response and data will be returned.  If the ETag matches the server-side ETag an HTTP code of 304 will be returned with no data in the response body.
 
-As example of this can be seen with your browser and a traffic monitoring tool.
+As example of this can be seen with your browser and a traffic monitoring tool (or the raw headers).
 
 The following request is made through the Chrome browser: 
 
 `http://localhost/KHApi/api/characters` - localhost is just for demo purposes.  You'll be using the published api available at this root (http://api.kuroganehammer.com/api)
 
-Observe the ETag in Fiddler:
+Observe the ETag in your traffic monitoring tool (or just the response header):
 
 `ETag: "dc25816b2ea54addad7bad8edxxxxxxx"`
 
