@@ -33,4 +33,4 @@ This API uses [CacheCow](https://github.com/aliostad/CacheCow) to handle server-
 
 The API also specifically uses the SqlServer Cache Store to store caching information in the database rather than storing it in memory.  More information on that can be found [here](https://github.com/aliostad/CacheCow/wiki/Getting-started#cachecowserverentitytagstoresqlserver).
 
-As always, question can be routed to the email on my [GitHub Profile](https://github.com/Frannsoft) or twitter (@FrannDotExe)
+As always, questions can be routed to the email on my [GitHub Profile](https://github.com/Frannsoft) or twitter (@FrannDotExe)
