@@ -32,3 +32,5 @@ And the 304 returned with no data this time.  This means the data on the server 
 This API uses [CacheCow](https://github.com/aliostad/CacheCow) to handle server-side caching.  I am not affiliated with that software other than being a consumer of it.
 
 The API also specifically uses the SqlServer Cache Store to store caching information in the database rather than storing it in memory.  More information on that can be found [here](https://github.com/aliostad/CacheCow/wiki/Getting-started#cachecowserverentitytagstoresqlserver).
+
+As always, question can be routed to the email on my [GitHub Profile](https://github.com/Frannsoft) or twitter (@FrannDotExe)
