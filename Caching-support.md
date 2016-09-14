@@ -1,6 +1,6 @@
 ### Caching support in the FrannHammer Api
 
-Caching support is fairly standard.  All GET calls will currently return an eTag as part of the response headers.  This eTag is basically used as a checksum for the response data.
+Support for caching is fairly standard.  All GET calls will currently return an eTag as part of the response headers.  This eTag is basically used as a checksum for the response data.
 
 When creating a request to send to the server that you have sent before add the following request header:
 
