@@ -1,6 +1,4 @@
-### Searching Moves
-
-Character moves data can be searched and retrieved based on specific criteria that a move meets.  For example, if looking for all moves that have a `BaseDamage` of `10` the necessary request would
+Character's move data can be searched and retrieved based on specific criteria that a move meets.  For example, if looking for all moves that have a `BaseDamage` of `10` the necessary request would
 look like this:
 
 `/api/moves/search //optional fields parameter can go here as well.  Otherwise all default moves response body details will be returned.`
