@@ -2,7 +2,6 @@
 
 If you are looking for how to use the api rather than seeing what it's made of go [here](https://github.com/Frannsoft/FrannHammer/wiki).  
 
-
 <table>
 <tbody>
 <tr>
@@ -36,6 +35,10 @@ If you are looking for how to use the api rather than seeing what it's made of g
 <tr>
 <td><a href="#throwscontroller">ThrowsController</a></td>
 <td><a href="#throwtypescontroller">ThrowTypesController</a></td>
+</tr>
+<tr>
+<td><a href="#aihandleerrorattribute">AiHandleErrorAttribute</a></td>
+<td><a href="#excludeddatafilter">ExcludedDataFilter</a></td>
 </tr>
 </tbody>
 </table>
@@ -981,7 +984,7 @@ Update a specific <a href="#frannhammer.models.movement">FrannHammer.Models.Move
 
 Handles server operations dealing with <a href="#frannhammer.models.move">FrannHammer.Models.Move</a>s.
 
-### Constructor(FrannHammer.Services.IMetadataService)
+### Constructor(FrannHammer.Services.IMetadataService,StackExchange.Redis.IConnectionMultiplexer)
 
 Create a new <a href="#movescontroller">MovesController</a>.
 
@@ -1126,6 +1129,19 @@ Get the <a href="#frannhammer.models.setknockback">FrannHammer.Models.SetKnockba
 | fields | *System.String*<br>Specify which specific pieces of the response model you need via comma-separated values. 
 E.g., id,name to get back just the id and name.
  |
+
+#### Returns
+
+
+
+### MovesThatMeetCriteria(moveSearchModel, fields)
+
+Search through <a href="#frannhammer.models.move">FrannHammer.Models.Move</a>s based on their individual attributes.
+
+| Name | Description |
+| ---- | ----------- |
+| moveSearchModel | *FrannHammer.Models.MoveSearchModel*<br> |
+| fields | *System.String*<br> |
 
 #### Returns
 
@@ -1577,3 +1593,13 @@ Update a <a href="#frannhammer.models.throwtype">FrannHammer.Models.ThrowType</a
 #### Returns
 
 
+
+
+## AiHandleErrorAttribute
+
+Middleware for pushing exceptional data to the Application Insights instance.
+
+
+## ExcludedDataFilter
+
+Filters out Application Insights data that I do not want to store right now.
