@@ -1,7 +1,5 @@
 # FrannHammer.Api
 
-## If you are looking for how to use the api rather than seeing what it's made of go [here](https://github.com/Frannsoft/FrannHammer/wiki).  
-
 <table>
 <tbody>
 <tr>
@@ -540,7 +538,7 @@ Delete a <a href="#frannhammer.models.character">FrannHammer.Models.Character</a
 
 ### GetCharacter(id, fields)
 
-Get a specific <a href="#frannhammer.models.characterdto">FrannHammer.Models.CharacterDto</a>s details.
+Get a specific <a href="#frannhammer.models.characterdto">FrannHammer.Models.CharacterDto</a>s metadata.
 
 | Name | Description |
 | ---- | ----------- |
@@ -594,6 +592,32 @@ Get a specific <a href="#frannhammer.models.characterdto">FrannHammer.Models.Cha
 | fields | *System.String*<br>Specify which specific pieces of the response model you need via comma-separated values. 
 E.g., id,name to get back just the id and name.
  |
+
+#### Returns
+
+
+
+### GetCharacterDetailsById(id, fields)
+
+Returns character metadata (<a href="#frannhammer.models.characterdto">FrannHammer.Models.CharacterDto</a>), movement data (<a href="#frannhammer.models.movementdto">FrannHammer.Models.MovementDto</a>) and character attribute data (<a href="#frannhammer.models.characterattributedto">FrannHammer.Models.CharacterAttributeDto</a>) all in one request.
+
+| Name | Description |
+| ---- | ----------- |
+| id | *System.Int32*<br> |
+| fields | *System.String*<br> |
+
+#### Returns
+
+
+
+### GetCharacterDetailsByName(name, fields)
+
+Returns character metadata (<a href="#frannhammer.models.characterdto">FrannHammer.Models.CharacterDto</a>), movement data (<a href="#frannhammer.models.movementdto">FrannHammer.Models.MovementDto</a>) and character attribute data (<a href="#frannhammer.models.characterattributedto">FrannHammer.Models.CharacterAttributeDto</a>) all in one request.
+
+| Name | Description |
+| ---- | ----------- |
+| name | *System.String*<br> |
+| fields | *System.String*<br> |
 
 #### Returns
 
@@ -668,6 +692,32 @@ Get all of the <a href="#frannhammer.models.characterdto">FrannHammer.Models.Cha
 | fields | *System.String*<br>Specify which specific pieces of the response model you need via comma-separated values. 
 E.g., id,name to get back just the id and name.
  |
+
+#### Returns
+
+
+
+### GetDetailedMovesForCharacter(id, fields)
+
+Get all the <a href="#frannhammer.models.move">FrannHammer.Models.Move</a> data for a specific <a href="#frannhammer.models.character">FrannHammer.Models.Character</a> broken out into stronger typed response objects. This is designed to make sifting through the data easier.
+
+| Name | Description |
+| ---- | ----------- |
+| id | *System.Int32*<br> |
+| fields | *System.String*<br> |
+
+#### Returns
+
+
+
+### GetDetailedMovesForCharacterByName(name, fields)
+
+Get all the <a href="#frannhammer.models.move">FrannHammer.Models.Move</a> data for a specific <a href="#frannhammer.models.character">FrannHammer.Models.Character</a> broken out into stronger typed response objects. This is designed to make sifting through the data easier.
+
+| Name | Description |
+| ---- | ----------- |
+| name | *System.String*<br> |
+| fields | *System.String*<br> |
 
 #### Returns
 
@@ -1030,6 +1080,21 @@ E.g., id,name to get back just the id and name.
 
 
 
+### GetMoveAutocancelData(id, fields)
+
+Get the <a href="#frannhammer.models.autocancel">FrannHammer.Models.Autocancel</a> data associated with this move.
+
+| Name | Description |
+| ---- | ----------- |
+| id | *System.Int32*<br> |
+| fields | *System.String*<br>Specify which specific pieces of the response model you need via comma-separated values. 
+E.g., id,name to get back just the id and name.
+ |
+
+#### Returns
+
+
+
 ### GetMoveBaseDamageData(id, fields)
 
 Get the <a href="#frannhammer.models.basedamage">FrannHammer.Models.BaseDamage</a> data associated with this move.
@@ -1078,6 +1143,21 @@ E.g., id,name to get back just the id and name.
 ### GetMoveKnockbackGrowthData(id, fields)
 
 Get the <a href="#frannhammer.models.knockbackgrowth">FrannHammer.Models.KnockbackGrowth</a> data associated with this <a href="#frannhammer.models.move">FrannHammer.Models.Move</a>.
+
+| Name | Description |
+| ---- | ----------- |
+| id | *System.Int32*<br> |
+| fields | *System.String*<br>Specify which specific pieces of the response model you need via comma-separated values. 
+E.g., id,name to get back just the id and name.
+ |
+
+#### Returns
+
+
+
+### GetMoveLandingLagData(id, fields)
+
+Get the <a href="#frannhammer.models.landinglag">FrannHammer.Models.LandingLag</a> data associated with this move.
 
 | Name | Description |
 | ---- | ----------- |
