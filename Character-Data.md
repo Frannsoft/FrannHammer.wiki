@@ -78,7 +78,7 @@ Right now the way to get back parsed out data is to use one of the available cal
 
 For bulk data retrieval in a more parsed format use `/api/characters/{id}/detailedmoves` or `/api/characters/name/{name}/detailedmoves`.  These calls will bring back all of a character's moves (excluding throw data right now) in the same format that calling `/api/moves/{id}/basedamages` and others like it would return.  
 
-Here's an example, via the [Swagger docs - click to view example results].  Notice how each move is separated into its respective hitboxes along with other pertinent information depending on the type of move.  Each item in the response consists of the move name, id and specific column information (such as, angle, hitboxes, base damage, base/set knockback, etc.)
+Here's an example, via the [Swagger docs - click to view example results](http://api.kuroganehammer.com/api/Characters/name/greninja/detailedmoves).  Notice how each move is separated into its respective hitboxes along with other pertinent information depending on the type of move.  Each item in the response consists of the move name, id and specific column information (such as, angle, hitboxes, base damage, base/set knockback, etc.)
 
 Hopefully this helps reduce any manual parsing you might be doing in your usage of the api.
 
