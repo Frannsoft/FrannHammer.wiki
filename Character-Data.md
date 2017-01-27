@@ -22,7 +22,7 @@ Get all character metadata:
 
 - **lastModified**- When the data for this character entry was last changed in the database
 
-- **full_url** - The full, instantly usable to the KuroganeHammer site page for this character
+- **fullUrl** - The full, instantly usable to the KuroganeHammer site page for this character
 
 
 The Id and details of a character can also be retrieved via:
