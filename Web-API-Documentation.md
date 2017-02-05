@@ -1,6 +1,6 @@
 # FrannHammer.Api
 
-### If you are looking for how to use the api rather than seeing what it's made of go [here](https://github.com/Frannsoft/FrannHammer/wiki)
+### If you are looking for how to use the api rather than seeing what it's made of go [here](https://github.com/Frannsoft/FrannHammer/wiki).
 
 <table>
 <tbody>
