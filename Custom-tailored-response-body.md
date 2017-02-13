@@ -1,6 +1,6 @@
 ### How to form your own response body based on the default model 
 
-By default, all GET requests will return the listed DTO in the response body (listed on the Swagger docs).  The body will contain all fields present on the model type.  Consumers who do not necessarily need all of the data in the default response body can list the specific fields they care about in the request url.  This should help with response sizes and ensure responses are as light as possible for consumers.
+By default, all GET requests will return the listed DTO in the response body (listed on the [Swagger docs](http://api.kuroganehammer.com/swagger/ui/index)).  The body will contain all fields present on the model type.  Consumers who do not necessarily need all of the data in the default response body can list the specific fields they care about in the request url.  This should help with response sizes and ensure responses are as light as possible for consumers.
 
 By default `api/characters/name/mario` will return the following response body:
 
