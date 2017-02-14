@@ -88,4 +88,4 @@ Hopefully this helps reduce any manual parsing you might be doing in your usage 
 
 Think of the meat and potatoes of a character's page on KuroganeHammer's website for the moves data and the Character Attribute pages for the /characterattributes call.  For character attributes in the case, the only data that will be returned is data specific to the Id of a single character.
 
-These are the basics of getting character information and may be the most commonly made calls.  Lots of options are in the pipeline for sorting and organization as well as lighter requests that return less data (perhaps just the Id and Name of a character for example).  Remember this Web Api is still in beta and lots is changing rapidly.
+These are the basics of getting character information and may be the most commonly made calls.  Remember this Web Api is still in beta and lots is changing rapidly.
