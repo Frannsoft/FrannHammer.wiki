@@ -18,26 +18,29 @@
 </tr>
 <tr>
 <td><a href="#characterscontroller">CharactersController</a></td>
+<td><a href="#firstactionableframescontroller">FirstActionableFramesController</a></td>
+</tr>
+<tr>
 <td><a href="#hitboxescontroller">HitboxesController</a></td>
-</tr>
-<tr>
 <td><a href="#knockbackgrowthscontroller">KnockbackGrowthsController</a></td>
+</tr>
+<tr>
 <td><a href="#movementscontroller">MovementsController</a></td>
-</tr>
-<tr>
 <td><a href="#movescontroller">MovesController</a></td>
+</tr>
+<tr>
 <td><a href="#notationscontroller">NotationsController</a></td>
-</tr>
-<tr>
 <td><a href="#setknockbackscontroller">SetKnockbacksController</a></td>
+</tr>
+<tr>
 <td><a href="#smashattributetypescontroller">SmashAttributeTypesController</a></td>
-</tr>
-<tr>
 <td><a href="#throwscontroller">ThrowsController</a></td>
-<td><a href="#throwtypescontroller">ThrowTypesController</a></td>
 </tr>
 <tr>
+<td><a href="#throwtypescontroller">ThrowTypesController</a></td>
 <td><a href="#aihandleerrorattribute">AiHandleErrorAttribute</a></td>
+</tr>
+<tr>
 <td><a href="#excludeddatafilter">ExcludedDataFilter</a></td>
 </tr>
 </tbody>
@@ -126,7 +129,7 @@ Delete a <a href="#frannhammer.models.angle">FrannHammer.Models.Angle</a>.
 
 ### GetAngle(id, fields)
 
-Get a specific <a href="#frannhammer.models.angledto">FrannHammer.Models.AngleDto</a>s details.
+Get a specific <a href="#frannhammer.models.dtos.angledto">FrannHammer.Models.DTOs.AngleDto</a>s details.
 
 | Name | Description |
 | ---- | ----------- |
@@ -141,7 +144,7 @@ E.g., id,name to get back just the id and name.
 
 ### GetAngles(fields)
 
-Get all <a href="#frannhammer.models.angledto">FrannHammer.Models.AngleDto</a>s.
+Get all <a href="#frannhammer.models.dtos.angledto">FrannHammer.Models.DTOs.AngleDto</a>s.
 
 | Name | Description |
 | ---- | ----------- |
@@ -155,11 +158,11 @@ E.g., id,name to get back just the id and name.
 
 ### PostAngle(dto)
 
-Create a new <a href="#frannhammer.models.angledto">FrannHammer.Models.AngleDto</a>.
+Create a new <a href="#frannhammer.models.dtos.angledto">FrannHammer.Models.DTOs.AngleDto</a>.
 
 | Name | Description |
 | ---- | ----------- |
-| dto | *FrannHammer.Models.AngleDto*<br> |
+| dto | *FrannHammer.Models.DTOs.AngleDto*<br> |
 
 #### Returns
 
@@ -167,12 +170,12 @@ Create a new <a href="#frannhammer.models.angledto">FrannHammer.Models.AngleDto<
 
 ### PutAngle(id, dto)
 
-Update a <a href="#frannhammer.models.angledto">FrannHammer.Models.AngleDto</a>.
+Update a <a href="#frannhammer.models.dtos.angledto">FrannHammer.Models.DTOs.AngleDto</a>.
 
 | Name | Description |
 | ---- | ----------- |
 | id | *System.Int32*<br> |
-| dto | *FrannHammer.Models.AngleDto*<br> |
+| dto | *FrannHammer.Models.DTOs.AngleDto*<br> |
 
 #### Returns
 
@@ -219,7 +222,7 @@ Delete a <a href="#frannhammer.models.basedamage">FrannHammer.Models.BaseDamage<
 
 ### GetBaseDamage(id, fields)
 
-Get a specific <a href="#frannhammer.models.basedamagedto">FrannHammer.Models.BaseDamageDto</a>s details.
+Get a specific <a href="#frannhammer.models.dtos.basedamagedto">FrannHammer.Models.DTOs.BaseDamageDto</a>s details.
 
 | Name | Description |
 | ---- | ----------- |
@@ -234,7 +237,7 @@ E.g., id,name to get back just the id and name.
 
 ### GetBaseDamages(fields)
 
-Get all <a href="#frannhammer.models.basedamagedto">FrannHammer.Models.BaseDamageDto</a>s.
+Get all <a href="#frannhammer.models.dtos.basedamagedto">FrannHammer.Models.DTOs.BaseDamageDto</a>s.
 
 | Name | Description |
 | ---- | ----------- |
@@ -248,11 +251,11 @@ E.g., id,name to get back just the id and name.
 
 ### PostBaseDamage(dto)
 
-Create a new <a href="#frannhammer.models.basedamagedto">FrannHammer.Models.BaseDamageDto</a>.
+Create a new <a href="#frannhammer.models.dtos.basedamagedto">FrannHammer.Models.DTOs.BaseDamageDto</a>.
 
 | Name | Description |
 | ---- | ----------- |
-| dto | *FrannHammer.Models.BaseDamageDto*<br> |
+| dto | *FrannHammer.Models.DTOs.BaseDamageDto*<br> |
 
 #### Returns
 
@@ -260,12 +263,12 @@ Create a new <a href="#frannhammer.models.basedamagedto">FrannHammer.Models.Base
 
 ### PutBaseDamage(id, dto)
 
-Update a <a href="#frannhammer.models.basedamagedto">FrannHammer.Models.BaseDamageDto</a>.
+Update a <a href="#frannhammer.models.dtos.basedamagedto">FrannHammer.Models.DTOs.BaseDamageDto</a>.
 
 | Name | Description |
 | ---- | ----------- |
 | id | *System.Int32*<br> |
-| dto | *FrannHammer.Models.BaseDamageDto*<br> |
+| dto | *FrannHammer.Models.DTOs.BaseDamageDto*<br> |
 
 #### Returns
 
@@ -298,7 +301,7 @@ Delete a <a href="#frannhammer.models.baseknockback">FrannHammer.Models.BaseKnoc
 
 ### GetBaseKnockback(id, fields)
 
-Get a specific <a href="#frannhammer.models.baseknockbackdto">FrannHammer.Models.BaseKnockbackDto</a>s details.
+Get a specific <a href="#frannhammer.models.dtos.baseknockbackdto">FrannHammer.Models.DTOs.BaseKnockbackDto</a>s details.
 
 | Name | Description |
 | ---- | ----------- |
@@ -313,7 +316,7 @@ E.g., id,name to get back just the id and name.
 
 ### GetBaseKnockbacks(fields)
 
-Get all <a href="#frannhammer.models.baseknockbackdto">FrannHammer.Models.BaseKnockbackDto</a>s.
+Get all <a href="#frannhammer.models.dtos.baseknockbackdto">FrannHammer.Models.DTOs.BaseKnockbackDto</a>s.
 
 | Name | Description |
 | ---- | ----------- |
@@ -327,11 +330,11 @@ E.g., id,name to get back just the id and name.
 
 ### PostBaseKnockback(dto)
 
-Create a new <a href="#frannhammer.models.baseknockbackdto">FrannHammer.Models.BaseKnockbackDto</a>.
+Create a new <a href="#frannhammer.models.dtos.baseknockbackdto">FrannHammer.Models.DTOs.BaseKnockbackDto</a>.
 
 | Name | Description |
 | ---- | ----------- |
-| dto | *FrannHammer.Models.BaseKnockbackDto*<br> |
+| dto | *FrannHammer.Models.DTOs.BaseKnockbackDto*<br> |
 
 #### Returns
 
@@ -339,12 +342,12 @@ Create a new <a href="#frannhammer.models.baseknockbackdto">FrannHammer.Models.B
 
 ### PutBaseKnockback(id, dto)
 
-Update a <a href="#frannhammer.models.baseknockbackdto">FrannHammer.Models.BaseKnockbackDto</a>.
+Update a <a href="#frannhammer.models.dtos.baseknockbackdto">FrannHammer.Models.DTOs.BaseKnockbackDto</a>.
 
 | Name | Description |
 | ---- | ----------- |
 | id | *System.Int32*<br> |
-| dto | *FrannHammer.Models.BaseKnockbackDto*<br> |
+| dto | *FrannHammer.Models.DTOs.BaseKnockbackDto*<br> |
 
 #### Returns
 
@@ -399,6 +402,21 @@ E.g., id,name to get back just the id and name.
 
 
 
+### GetCharacterAttributeByName(name, fields)
+
+Get a specific <a href="#frannhammer.models.characterattribute">FrannHammer.Models.CharacterAttribute</a> by its name.
+
+| Name | Description |
+| ---- | ----------- |
+| name | *System.String*<br> |
+| fields | *System.String*<br>Specify which specific pieces of the response model you need via comma-separated values. 
+E.g., id,name to get back just the id and name.
+ |
+
+#### Returns
+
+
+
 ### GetCharacterAttributes(fields)
 
 Get all <a href="#frannhammer.models.characterattribute">FrannHammer.Models.CharacterAttribute</a>s.
@@ -419,7 +437,7 @@ Create a new <a href="#frannhammer.models.characterattribute">FrannHammer.Models
 
 | Name | Description |
 | ---- | ----------- |
-| dto | *FrannHammer.Models.CharacterAttributeDto*<br> |
+| dto | *FrannHammer.Models.DTOs.CharacterAttributeDto*<br> |
 
 #### Returns
 
@@ -432,7 +450,7 @@ Update a <a href="#frannhammer.models.characterattribute">FrannHammer.Models.Cha
 | Name | Description |
 | ---- | ----------- |
 | id | *System.Int32*<br> |
-| dto | *FrannHammer.Models.CharacterAttributeDto*<br> |
+| dto | *FrannHammer.Models.DTOs.CharacterAttributeDto*<br> |
 
 #### Returns
 
@@ -498,7 +516,7 @@ Create a new <a href="#frannhammer.models.characterattributetype">FrannHammer.Mo
 
 | Name | Description |
 | ---- | ----------- |
-| dto | *FrannHammer.Models.CharacterAttributeTypeDto*<br> |
+| dto | *FrannHammer.Models.DTOs.CharacterAttributeTypeDto*<br> |
 
 #### Returns
 
@@ -511,7 +529,7 @@ Update a <a href="#frannhammer.models.characterattributetype">FrannHammer.Models
 | Name | Description |
 | ---- | ----------- |
 | id | *System.Int32*<br> |
-| dto | *FrannHammer.Models.CharacterAttributeTypeDto*<br> |
+| dto | *FrannHammer.Models.DTOs.CharacterAttributeTypeDto*<br> |
 
 #### Returns
 
@@ -540,7 +558,7 @@ Delete a <a href="#frannhammer.models.character">FrannHammer.Models.Character</a
 
 ### GetCharacter(id, fields)
 
-Get a specific <a href="#frannhammer.models.characterdto">FrannHammer.Models.CharacterDto</a>s metadata.
+Get a specific <a href="#frannhammer.models.dtos.characterdto">FrannHammer.Models.DTOs.CharacterDto</a>s metadata.
 
 | Name | Description |
 | ---- | ----------- |
@@ -555,7 +573,7 @@ E.g., id,name to get back just the id and name.
 
 ### GetCharacterAttributesForCharacter(id, smashAttributeTypeId, fields)
 
-Get all the <a href="#frannhammer.models.characterattribute">FrannHammer.Models.CharacterAttribute</a>s of a specific <a href="#frannhammer.models.character">FrannHammer.Models.Character</a>. These will be returned as <a href="#frannhammer.models.characterattributedto">FrannHammer.Models.CharacterAttributeDto</a>s.
+Get all the <a href="#frannhammer.models.characterattribute">FrannHammer.Models.CharacterAttribute</a>s of a specific <a href="#frannhammer.models.character">FrannHammer.Models.Character</a>. These will be returned as <a href="#frannhammer.models.dtos.characterattributedto">FrannHammer.Models.DTOs.CharacterAttributeDto</a>s.
 
 | Name | Description |
 | ---- | ----------- |
@@ -571,7 +589,7 @@ E.g., id,name to get back just the id and name.
 
 ### GetCharacterAttributesForCharacter(id, fields)
 
-Get all the <a href="#frannhammer.models.characterattribute">FrannHammer.Models.CharacterAttribute</a>s of a specific <a href="#frannhammer.models.character">FrannHammer.Models.Character</a>. These will be returned as <a href="#frannhammer.models.characterattributedto">FrannHammer.Models.CharacterAttributeDto</a>s.
+Get all the <a href="#frannhammer.models.characterattribute">FrannHammer.Models.CharacterAttribute</a>s of a specific <a href="#frannhammer.models.character">FrannHammer.Models.Character</a>. These will be returned as <a href="#frannhammer.models.dtos.characterattributedto">FrannHammer.Models.DTOs.CharacterAttributeDto</a>s.
 
 | Name | Description |
 | ---- | ----------- |
@@ -584,9 +602,40 @@ E.g., id,name to get back just the id and name.
 
 
 
+### GetCharacterAttributesForCharacterByName(name, smashAttributeTypeName, fields)
+
+Get all the <a href="#frannhammer.models.characterattribute">FrannHammer.Models.CharacterAttribute</a>s of a specific <a href="#frannhammer.models.character">FrannHammer.Models.Character</a> by their name. These will be returned as <a href="#frannhammer.models.dtos.characterattributedto">FrannHammer.Models.DTOs.CharacterAttributeDto</a>s.
+
+| Name | Description |
+| ---- | ----------- |
+| name | *System.String*<br> |
+| smashAttributeTypeName | *System.String*<br> |
+| fields | *System.String*<br>Specify which specific pieces of the response model you need via comma-separated values. 
+E.g., id,name to get back just the id and name.
+ |
+
+#### Returns
+
+
+
+### GetCharacterAttributesForCharacterByName(name, fields)
+
+Get all the <a href="#frannhammer.models.characterattribute">FrannHammer.Models.CharacterAttribute</a>s of a specific <a href="#frannhammer.models.character">FrannHammer.Models.Character</a> by their name. These will be returned as <a href="#frannhammer.models.dtos.characterattributedto">FrannHammer.Models.DTOs.CharacterAttributeDto</a>s.
+
+| Name | Description |
+| ---- | ----------- |
+| name | *System.String*<br> |
+| fields | *System.String*<br>Specify which specific pieces of the response model you need via comma-separated values. 
+E.g., id,name to get back just the id and name.
+ |
+
+#### Returns
+
+
+
 ### GetCharacterByName(name, fields)
 
-Get a specific <a href="#frannhammer.models.characterdto">FrannHammer.Models.CharacterDto</a>s details by their name.
+Get a specific <a href="#frannhammer.models.dtos.characterdto">FrannHammer.Models.DTOs.CharacterDto</a>s details by their name.
 
 | Name | Description |
 | ---- | ----------- |
@@ -601,7 +650,7 @@ E.g., id,name to get back just the id and name.
 
 ### GetCharacterDetailsById(id, fields)
 
-Returns character metadata (<a href="#frannhammer.models.characterdto">FrannHammer.Models.CharacterDto</a>), movement data (<a href="#frannhammer.models.movementdto">FrannHammer.Models.MovementDto</a>) and character attribute data (<a href="#frannhammer.models.characterattributedto">FrannHammer.Models.CharacterAttributeDto</a>) all in one request.
+Returns character metadata (<a href="#frannhammer.models.dtos.characterdto">FrannHammer.Models.DTOs.CharacterDto</a>), movement data (<a href="#frannhammer.models.dtos.movementdto">FrannHammer.Models.DTOs.MovementDto</a>) and character attribute data (<a href="#frannhammer.models.dtos.characterattributedto">FrannHammer.Models.DTOs.CharacterAttributeDto</a>) all in one request.
 
 | Name | Description |
 | ---- | ----------- |
@@ -614,7 +663,7 @@ Returns character metadata (<a href="#frannhammer.models.characterdto">FrannHamm
 
 ### GetCharacterDetailsByName(name, fields)
 
-Returns character metadata (<a href="#frannhammer.models.characterdto">FrannHammer.Models.CharacterDto</a>), movement data (<a href="#frannhammer.models.movementdto">FrannHammer.Models.MovementDto</a>) and character attribute data (<a href="#frannhammer.models.characterattributedto">FrannHammer.Models.CharacterAttributeDto</a>) all in one request.
+Returns character metadata (<a href="#frannhammer.models.dtos.characterdto">FrannHammer.Models.DTOs.CharacterDto</a>), movement data (<a href="#frannhammer.models.dtos.movementdto">FrannHammer.Models.DTOs.MovementDto</a>) and character attribute data (<a href="#frannhammer.models.dtos.characterattributedto">FrannHammer.Models.DTOs.CharacterAttributeDto</a>) all in one request.
 
 | Name | Description |
 | ---- | ----------- |
@@ -640,6 +689,21 @@ E.g., id,name to get back just the id and name.
 
 
 
+### GetCharacterMoveAnglesByName(name, fields)
+
+Get all the <a href="#frannhammer.models.angle">FrannHammer.Models.Angle</a>s of a specific <a href="#frannhammer.models.character">FrannHammer.Models.Character</a>'s moves by their name.
+
+| Name | Description |
+| ---- | ----------- |
+| name | *System.String*<br> |
+| fields | *System.String*<br>Specify which specific pieces of the response model you need via comma-separated values. 
+E.g., id,name to get back just the id and name.
+ |
+
+#### Returns
+
+
+
 ### GetCharacterMoveBaseDamages(id, fields)
 
 Get all the <a href="#frannhammer.models.basedamage">FrannHammer.Models.BaseDamage</a>s of a specific <a href="#frannhammer.models.character">FrannHammer.Models.Character</a>'s moves.
@@ -647,6 +711,21 @@ Get all the <a href="#frannhammer.models.basedamage">FrannHammer.Models.BaseDama
 | Name | Description |
 | ---- | ----------- |
 | id | *System.Int32*<br> |
+| fields | *System.String*<br>Specify which specific pieces of the response model you need via comma-separated values. 
+/// E.g., id,name to get back just the id and name.
+ |
+
+#### Returns
+
+
+
+### GetCharacterMoveBaseDamagesByName(name, fields)
+
+Get all the <a href="#frannhammer.models.basedamage">FrannHammer.Models.BaseDamage</a>s of a specific <a href="#frannhammer.models.character">FrannHammer.Models.Character</a>'s moves by their name.
+
+| Name | Description |
+| ---- | ----------- |
+| name | *System.String*<br> |
 | fields | *System.String*<br>Specify which specific pieces of the response model you need via comma-separated values. 
 /// E.g., id,name to get back just the id and name.
  |
@@ -670,6 +749,21 @@ E.g., id,name to get back just the id and name.
 
 
 
+### GetCharacterMoveHitboxesByName(name, fields)
+
+Get all the <a href="#frannhammer.models.hitbox">FrannHammer.Models.Hitbox</a>es of a specific <a href="#frannhammer.models.character">FrannHammer.Models.Character</a>'s moves by their name.
+
+| Name | Description |
+| ---- | ----------- |
+| name | *System.String*<br> |
+| fields | *System.String*<br>Specify which specific pieces of the response model you need via comma-separated values. 
+E.g., id,name to get back just the id and name.
+ |
+
+#### Returns
+
+
+
 ### GetCharacterMoveKnockbackGrowths(id, fields)
 
 Get all the <a href="#frannhammer.models.knockbackgrowth">FrannHammer.Models.KnockbackGrowth</a>es of a specific <a href="#frannhammer.models.character">FrannHammer.Models.Character</a>'s moves.
@@ -685,9 +779,24 @@ E.g., id,name to get back just the id and name.
 
 
 
+### GetCharacterMoveKnockbackGrowthsByName(name, fields)
+
+Get all the <a href="#frannhammer.models.knockbackgrowth">FrannHammer.Models.KnockbackGrowth</a>es of a specific <a href="#frannhammer.models.character">FrannHammer.Models.Character</a>'s moves by their name.
+
+| Name | Description |
+| ---- | ----------- |
+| name | *System.String*<br> |
+| fields | *System.String*<br>Specify which specific pieces of the response model you need via comma-separated values. 
+E.g., id,name to get back just the id and name.
+ |
+
+#### Returns
+
+
+
 ### GetCharacters(fields)
 
-Get all of the <a href="#frannhammer.models.characterdto">FrannHammer.Models.CharacterDto</a> details.
+Get all of the <a href="#frannhammer.models.dtos.characterdto">FrannHammer.Models.DTOs.CharacterDto</a> details.
 
 | Name | Description |
 | ---- | ----------- |
@@ -740,6 +849,21 @@ E.g., id,name to get back just the id and name.
 
 
 
+### GetMovementsForCharacterByName(name, fields)
+
+Get all the <a href="#frannhammer.models.movement">FrannHammer.Models.Movement</a> data for a specific <a href="#frannhammer.models.character">FrannHammer.Models.Character</a> by their name.
+
+| Name | Description |
+| ---- | ----------- |
+| name | *System.String*<br> |
+| fields | *System.String*<br>Specify which specific pieces of the response model you need via comma-separated values. 
+E.g., id,name to get back just the id and name.
+ |
+
+#### Returns
+
+
+
 ### GetMovesForCharacter(id, fields)
 
 Get all the <a href="#frannhammer.models.move">FrannHammer.Models.Move</a> data for a specific <a href="#frannhammer.models.character">FrannHammer.Models.Character</a>.
@@ -747,6 +871,21 @@ Get all the <a href="#frannhammer.models.move">FrannHammer.Models.Move</a> data 
 | Name | Description |
 | ---- | ----------- |
 | id | *System.Int32*<br> |
+| fields | *System.String*<br>Specify which specific pieces of the response model you need via comma-separated values. 
+E.g., id,name to get back just the id and name.
+ |
+
+#### Returns
+
+
+
+### GetMovesForCharacterByName(name, fields)
+
+Get all the <a href="#frannhammer.models.move">FrannHammer.Models.Move</a> data for a specific <a href="#frannhammer.models.character">FrannHammer.Models.Character</a> by their name.
+
+| Name | Description |
+| ---- | ----------- |
+| name | *System.String*<br> |
 | fields | *System.String*<br>Specify which specific pieces of the response model you need via comma-separated values. 
 E.g., id,name to get back just the id and name.
  |
@@ -770,13 +909,28 @@ E.g., id,name to get back just the id and name.
 
 
 
-### PostCharacter(dto)
+### GetThrowsForCharacterByName(name, fields)
 
-Create a new <a href="#frannhammer.models.characterdto">FrannHammer.Models.CharacterDto</a>.
+Get all the <a href="#frannhammer.models.throw">FrannHammer.Models.Throw</a>s for the specific <a href="#frannhammer.models.character">FrannHammer.Models.Character</a> by their name.
 
 | Name | Description |
 | ---- | ----------- |
-| dto | *FrannHammer.Models.CharacterDto*<br> |
+| name | *System.String*<br> |
+| fields | *System.String*<br>Specify which specific pieces of the response model you need via comma-separated values. 
+E.g., id,name to get back just the id and name.
+ |
+
+#### Returns
+
+
+
+### PostCharacter(dto)
+
+Create a new <a href="#frannhammer.models.dtos.characterdto">FrannHammer.Models.DTOs.CharacterDto</a>.
+
+| Name | Description |
+| ---- | ----------- |
+| dto | *FrannHammer.Models.DTOs.CharacterDto*<br> |
 
 #### Returns
 
@@ -784,12 +938,91 @@ Create a new <a href="#frannhammer.models.characterdto">FrannHammer.Models.Chara
 
 ### PutCharacter(id, dto)
 
-Update a <a href="#frannhammer.models.characterdto">FrannHammer.Models.CharacterDto</a>.
+Update a <a href="#frannhammer.models.dtos.characterdto">FrannHammer.Models.DTOs.CharacterDto</a>.
 
 | Name | Description |
 | ---- | ----------- |
 | id | *System.Int32*<br> |
-| dto | *FrannHammer.Models.CharacterDto*<br> |
+| dto | *FrannHammer.Models.DTOs.CharacterDto*<br> |
+
+#### Returns
+
+
+
+
+## FirstActionableFramesController
+
+Handles operation dealing with <a href="#frannhammer.models.firstactionableframe">FrannHammer.Models.FirstActionableFrame</a>
+
+### Constructor(metadataService)
+
+Create a new <a href="#firstactionableframescontroller">FirstActionableFramesController</a> to interact with the server.
+
+| Name | Description |
+| ---- | ----------- |
+| metadataService | *FrannHammer.Services.IMetadataService*<br> |
+
+### DeleteFirstActionableFrame(id)
+
+Delete a <a href="#frannhammer.models.firstactionableframe">FrannHammer.Models.FirstActionableFrame</a>.
+
+| Name | Description |
+| ---- | ----------- |
+| id | *System.Int32*<br> |
+
+#### Returns
+
+
+
+### GetFirstActionableFrame(id, fields)
+
+Get a specific <a href="#frannhammer.models.dtos.firstactionableframedto">FrannHammer.Models.DTOs.FirstActionableFrameDto</a>s details.
+
+| Name | Description |
+| ---- | ----------- |
+| id | *System.Int32*<br> |
+| fields | *System.String*<br>Specify which specific pieces of the response model you need via comma-separated values. 
+E.g., id,name to get back just the id and name.
+ |
+
+#### Returns
+
+
+
+### GetFirstActionableFrames(fields)
+
+Get all <a href="#frannhammer.models.dtos.firstactionableframedto">FrannHammer.Models.DTOs.FirstActionableFrameDto</a>s.
+
+| Name | Description |
+| ---- | ----------- |
+| fields | *System.String*<br>Specify which specific pieces of the response model you need via comma-separated values. 
+E.g., id,name to get back just the id and name.
+ |
+
+#### Returns
+
+
+
+### PostFirstActionableFrame(dto)
+
+Create a new <a href="#frannhammer.models.dtos.firstactionableframedto">FrannHammer.Models.DTOs.FirstActionableFrameDto</a>.
+
+| Name | Description |
+| ---- | ----------- |
+| dto | *FrannHammer.Models.DTOs.FirstActionableFrameDto*<br> |
+
+#### Returns
+
+
+
+### PutFirstActionableFrame(id, dto)
+
+Update a <a href="#frannhammer.models.dtos.firstactionableframedto">FrannHammer.Models.DTOs.FirstActionableFrameDto</a>.
+
+| Name | Description |
+| ---- | ----------- |
+| id | *System.Int32*<br> |
+| dto | *FrannHammer.Models.DTOs.FirstActionableFrameDto*<br> |
 
 #### Returns
 
@@ -818,7 +1051,7 @@ Delete a <a href="#frannhammer.models.hitbox">FrannHammer.Models.Hitbox</a>.
 
 ### GetHitbox(id, fields)
 
-Get a specific <a href="#frannhammer.models.hitboxdto">FrannHammer.Models.HitboxDto</a>s details.
+Get a specific <a href="#frannhammer.models.dtos.hitboxdto">FrannHammer.Models.DTOs.HitboxDto</a>s details.
 
 | Name | Description |
 | ---- | ----------- |
@@ -833,7 +1066,7 @@ E.g., id,name to get back just the id and name.
 
 ### GetHitboxes(fields)
 
-Get all <a href="#frannhammer.models.hitboxdto">FrannHammer.Models.HitboxDto</a>s.
+Get all <a href="#frannhammer.models.dtos.hitboxdto">FrannHammer.Models.DTOs.HitboxDto</a>s.
 
 | Name | Description |
 | ---- | ----------- |
@@ -851,7 +1084,7 @@ Create a new <a href="#frannhammer.models.hitbox">FrannHammer.Models.Hitbox</a>.
 
 | Name | Description |
 | ---- | ----------- |
-| dto | *FrannHammer.Models.HitboxDto*<br> |
+| dto | *FrannHammer.Models.DTOs.HitboxDto*<br> |
 
 #### Returns
 
@@ -864,7 +1097,7 @@ Update a <a href="#frannhammer.models.hitbox">FrannHammer.Models.Hitbox</a>.
 | Name | Description |
 | ---- | ----------- |
 | id | *System.Int32*<br> |
-| dto | *FrannHammer.Models.HitboxDto*<br> |
+| dto | *FrannHammer.Models.DTOs.HitboxDto*<br> |
 
 #### Returns
 
@@ -893,7 +1126,7 @@ Delete a <a href="#frannhammer.models.knockbackgrowth">FrannHammer.Models.Knockb
 
 ### GetKnockbackGrowth(id, fields)
 
-Get a specific <a href="#frannhammer.models.knockbackgrowthdto">FrannHammer.Models.KnockbackGrowthDto</a>s details.
+Get a specific <a href="#frannhammer.models.dtos.knockbackgrowthdto">FrannHammer.Models.DTOs.KnockbackGrowthDto</a>s details.
 
 | Name | Description |
 | ---- | ----------- |
@@ -908,7 +1141,7 @@ E.g., id,name to get back just the id and name.
 
 ### GetKnockbackGrowths(fields)
 
-Get all <a href="#frannhammer.models.knockbackgrowthdto">FrannHammer.Models.KnockbackGrowthDto</a>s.
+Get all <a href="#frannhammer.models.dtos.knockbackgrowthdto">FrannHammer.Models.DTOs.KnockbackGrowthDto</a>s.
 
 | Name | Description |
 | ---- | ----------- |
@@ -922,11 +1155,11 @@ E.g., id,name to get back just the id and name.
 
 ### PostKnockbackGrowth(dto)
 
-Create a new <a href="#frannhammer.models.knockbackgrowthdto">FrannHammer.Models.KnockbackGrowthDto</a>.
+Create a new <a href="#frannhammer.models.dtos.knockbackgrowthdto">FrannHammer.Models.DTOs.KnockbackGrowthDto</a>.
 
 | Name | Description |
 | ---- | ----------- |
-| dto | *FrannHammer.Models.KnockbackGrowthDto*<br> |
+| dto | *FrannHammer.Models.DTOs.KnockbackGrowthDto*<br> |
 
 #### Returns
 
@@ -934,12 +1167,12 @@ Create a new <a href="#frannhammer.models.knockbackgrowthdto">FrannHammer.Models
 
 ### PutKnockbackGrowth(id, dto)
 
-Update a <a href="#frannhammer.models.knockbackgrowthdto">FrannHammer.Models.KnockbackGrowthDto</a>.
+Update a <a href="#frannhammer.models.dtos.knockbackgrowthdto">FrannHammer.Models.DTOs.KnockbackGrowthDto</a>.
 
 | Name | Description |
 | ---- | ----------- |
 | id | *System.Int32*<br> |
-| dto | *FrannHammer.Models.KnockbackGrowthDto*<br> |
+| dto | *FrannHammer.Models.DTOs.KnockbackGrowthDto*<br> |
 
 #### Returns
 
@@ -1012,7 +1245,7 @@ Create a new <a href="#frannhammer.models.movement">FrannHammer.Models.Movement<
 
 | Name | Description |
 | ---- | ----------- |
-| dto | *FrannHammer.Models.MovementDto*<br> |
+| dto | *FrannHammer.Models.DTOs.MovementDto*<br> |
 
 #### Returns
 
@@ -1025,7 +1258,7 @@ Update a specific <a href="#frannhammer.models.movement">FrannHammer.Models.Move
 | Name | Description |
 | ---- | ----------- |
 | id | *System.Int32*<br> |
-| dto | *FrannHammer.Models.MovementDto*<br> |
+| dto | *FrannHammer.Models.DTOs.MovementDto*<br> |
 
 #### Returns
 
@@ -1082,6 +1315,21 @@ E.g., id,name to get back just the id and name.
 
 
 
+### GetMoveAngleDataByName(name, fields)
+
+Get the <a href="#frannhammer.models.angle">FrannHammer.Models.Angle</a> data associated with this move by their name.
+
+| Name | Description |
+| ---- | ----------- |
+| name | *System.String*<br> |
+| fields | *System.String*<br>Specify which specific pieces of the response model you need via comma-separated values. 
+E.g., id,name to get back just the id and name.
+ |
+
+#### Returns
+
+
+
 ### GetMoveAutocancelData(id, fields)
 
 Get the <a href="#frannhammer.models.autocancel">FrannHammer.Models.Autocancel</a> data associated with this move.
@@ -1089,6 +1337,21 @@ Get the <a href="#frannhammer.models.autocancel">FrannHammer.Models.Autocancel</
 | Name | Description |
 | ---- | ----------- |
 | id | *System.Int32*<br> |
+| fields | *System.String*<br>Specify which specific pieces of the response model you need via comma-separated values. 
+E.g., id,name to get back just the id and name.
+ |
+
+#### Returns
+
+
+
+### GetMoveAutocancelDataByName(name, fields)
+
+Get the <a href="#frannhammer.models.autocancel">FrannHammer.Models.Autocancel</a> data associated with this move by their name.
+
+| Name | Description |
+| ---- | ----------- |
+| name | *System.String*<br> |
 | fields | *System.String*<br>Specify which specific pieces of the response model you need via comma-separated values. 
 E.g., id,name to get back just the id and name.
  |
@@ -1112,6 +1375,21 @@ E.g., id,name to get back just the id and name.
 
 
 
+### GetMoveBaseDamageDataByName(name, fields)
+
+Get the <a href="#frannhammer.models.basedamage">FrannHammer.Models.BaseDamage</a> data associated with this move by their name.
+
+| Name | Description |
+| ---- | ----------- |
+| name | *System.String*<br> |
+| fields | *System.String*<br>Specify which specific pieces of the response model you need via comma-separated values. 
+E.g., id,name to get back just the id and name.
+ |
+
+#### Returns
+
+
+
 ### GetMoveBaseKnockbackData(id, fields)
 
 Get the <a href="#frannhammer.models.baseknockback">FrannHammer.Models.BaseKnockback</a> data associated with this move.
@@ -1127,6 +1405,47 @@ E.g., id,name to get back just the id and name.
 
 
 
+### GetMoveBaseKnockbackData(name, fields)
+
+Get the <a href="#frannhammer.models.baseknockback">FrannHammer.Models.BaseKnockback</a> data associated with this move by their name.
+
+| Name | Description |
+| ---- | ----------- |
+| name | *System.String*<br> |
+| fields | *System.String*<br>Specify which specific pieces of the response model you need via comma-separated values. 
+E.g., id,name to get back just the id and name.
+ |
+
+#### Returns
+
+
+
+### GetMoveFirstActionableFrameData(id, fields)
+
+Get the <a href="#frannhammer.models.firstactionableframe">FrannHammer.Models.FirstActionableFrame</a> data associated with this <a href="#frannhammer.models.move">FrannHammer.Models.Move</a>.
+
+| Name | Description |
+| ---- | ----------- |
+| id | *System.Int32*<br> |
+| fields | *System.String*<br> |
+
+#### Returns
+
+
+
+### GetMoveFirstActionableFrameDataByName(name, fields)
+
+Get the <a href="#frannhammer.models.firstactionableframe">FrannHammer.Models.FirstActionableFrame</a> data associated with this <a href="#frannhammer.models.move">FrannHammer.Models.Move</a> by their name.
+
+| Name | Description |
+| ---- | ----------- |
+| name | *System.String*<br> |
+| fields | *System.String*<br> |
+
+#### Returns
+
+
+
 ### GetMoveHitboxData(id, fields)
 
 Get the <a href="#frannhammer.models.hitbox">FrannHammer.Models.Hitbox</a> data associated with this move.
@@ -1134,6 +1453,21 @@ Get the <a href="#frannhammer.models.hitbox">FrannHammer.Models.Hitbox</a> data 
 | Name | Description |
 | ---- | ----------- |
 | id | *System.Int32*<br> |
+| fields | *System.String*<br>Specify which specific pieces of the response model you need via comma-separated values. 
+E.g., id,name to get back just the id and name.
+ |
+
+#### Returns
+
+
+
+### GetMoveHitboxDataByName(name, fields)
+
+Get the <a href="#frannhammer.models.hitbox">FrannHammer.Models.Hitbox</a> data associated with this move by their name.
+
+| Name | Description |
+| ---- | ----------- |
+| name | *System.String*<br> |
 | fields | *System.String*<br>Specify which specific pieces of the response model you need via comma-separated values. 
 E.g., id,name to get back just the id and name.
  |
@@ -1157,6 +1491,21 @@ E.g., id,name to get back just the id and name.
 
 
 
+### GetMoveKnockbackGrowthDataByName(name, fields)
+
+Get the <a href="#frannhammer.models.knockbackgrowth">FrannHammer.Models.KnockbackGrowth</a> data associated with this <a href="#frannhammer.models.move">FrannHammer.Models.Move</a> by their name.
+
+| Name | Description |
+| ---- | ----------- |
+| name | *System.String*<br> |
+| fields | *System.String*<br>Specify which specific pieces of the response model you need via comma-separated values. 
+E.g., id,name to get back just the id and name.
+ |
+
+#### Returns
+
+
+
 ### GetMoveLandingLagData(id, fields)
 
 Get the <a href="#frannhammer.models.landinglag">FrannHammer.Models.LandingLag</a> data associated with this move.
@@ -1172,9 +1521,24 @@ E.g., id,name to get back just the id and name.
 
 
 
+### GetMoveLandingLagDataByName(name, fields)
+
+Get the <a href="#frannhammer.models.landinglag">FrannHammer.Models.LandingLag</a> data associated with this move by their name.
+
+| Name | Description |
+| ---- | ----------- |
+| name | *System.String*<br> |
+| fields | *System.String*<br>Specify which specific pieces of the response model you need via comma-separated values. 
+E.g., id,name to get back just the id and name.
+ |
+
+#### Returns
+
+
+
 ### GetMoves(fields)
 
-Get all moves. Not sure if this is sticking around.
+Get all moves.
 
 | Name | Description |
 | ---- | ----------- |
@@ -1216,6 +1580,21 @@ E.g., id,name to get back just the id and name.
 
 
 
+### GetMoveSetKnockbackDataByName(name, fields)
+
+Get the <a href="#frannhammer.models.setknockback">FrannHammer.Models.SetKnockback</a> data associated with this move by their name.
+
+| Name | Description |
+| ---- | ----------- |
+| name | *System.String*<br> |
+| fields | *System.String*<br>Specify which specific pieces of the response model you need via comma-separated values. 
+E.g., id,name to get back just the id and name.
+ |
+
+#### Returns
+
+
+
 ### MovesThatMeetCriteria(moveSearchModel, fields)
 
 Search through <a href="#frannhammer.models.move">FrannHammer.Models.Move</a>s based on their individual attributes.
@@ -1235,7 +1614,7 @@ Create a new <a href="#frannhammer.models.move">FrannHammer.Models.Move</a>.
 
 | Name | Description |
 | ---- | ----------- |
-| dto | *FrannHammer.Models.MoveDto*<br> |
+| dto | *FrannHammer.Models.DTOs.MoveDto*<br> |
 
 #### Returns
 
@@ -1248,7 +1627,7 @@ Update a <a href="#frannhammer.models.move">FrannHammer.Models.Move</a>.
 | Name | Description |
 | ---- | ----------- |
 | id | *System.Int32*<br> |
-| dto | *FrannHammer.Models.MoveDto*<br> |
+| dto | *FrannHammer.Models.DTOs.MoveDto*<br> |
 
 #### Returns
 
@@ -1314,7 +1693,7 @@ Create a new <a href="#frannhammer.models.notation">FrannHammer.Models.Notation<
 
 | Name | Description |
 | ---- | ----------- |
-| dto | *FrannHammer.Models.NotationDto*<br> |
+| dto | *FrannHammer.Models.DTOs.NotationDto*<br> |
 
 #### Returns
 
@@ -1327,7 +1706,7 @@ Update a <a href="#frannhammer.models.notation">FrannHammer.Models.Notation</a>.
 | Name | Description |
 | ---- | ----------- |
 | id | *System.Int32*<br> |
-| dto | *FrannHammer.Models.NotationDto*<br> |
+| dto | *FrannHammer.Models.DTOs.NotationDto*<br> |
 
 #### Returns
 
@@ -1384,7 +1763,7 @@ Delete a <a href="#frannhammer.models.setknockback">FrannHammer.Models.SetKnockb
 
 ### GetSetKnockback(id, fields)
 
-Get a specific <a href="#frannhammer.models.setknockbackdto">FrannHammer.Models.SetKnockbackDto</a>s details.
+Get a specific <a href="#frannhammer.models.dtos.setknockbackdto">FrannHammer.Models.DTOs.SetKnockbackDto</a>s details.
 
 | Name | Description |
 | ---- | ----------- |
@@ -1399,7 +1778,7 @@ E.g., id,name to get back just the id and name.
 
 ### GetSetKnockbacks(fields)
 
-Get all <a href="#frannhammer.models.setknockbackdto">FrannHammer.Models.SetKnockbackDto</a>s.
+Get all <a href="#frannhammer.models.dtos.setknockbackdto">FrannHammer.Models.DTOs.SetKnockbackDto</a>s.
 
 | Name | Description |
 | ---- | ----------- |
@@ -1413,11 +1792,11 @@ E.g., id,name to get back just the id and name.
 
 ### PostSetKnockback(dto)
 
-Create a new <a href="#frannhammer.models.setknockbackdto">FrannHammer.Models.SetKnockbackDto</a>.
+Create a new <a href="#frannhammer.models.dtos.setknockbackdto">FrannHammer.Models.DTOs.SetKnockbackDto</a>.
 
 | Name | Description |
 | ---- | ----------- |
-| dto | *FrannHammer.Models.SetKnockbackDto*<br> |
+| dto | *FrannHammer.Models.DTOs.SetKnockbackDto*<br> |
 
 #### Returns
 
@@ -1425,12 +1804,12 @@ Create a new <a href="#frannhammer.models.setknockbackdto">FrannHammer.Models.Se
 
 ### PutSetKnockback(id, dto)
 
-Update a <a href="#frannhammer.models.setknockbackdto">FrannHammer.Models.SetKnockbackDto</a>.
+Update a <a href="#frannhammer.models.dtos.setknockbackdto">FrannHammer.Models.DTOs.SetKnockbackDto</a>.
 
 | Name | Description |
 | ---- | ----------- |
 | id | *System.Int32*<br> |
-| dto | *FrannHammer.Models.SetKnockbackDto*<br> |
+| dto | *FrannHammer.Models.DTOs.SetKnockbackDto*<br> |
 
 #### Returns
 
@@ -1472,6 +1851,21 @@ E.g., id,name to get back just the id and name.
 
 
 
+### GetAllCharacterAttributeOfSmashAttributeTypeByName(name, fields)
+
+Get back all of the <a href="#frannhammer.models.smashattributetype">FrannHammer.Models.SmashAttributeType</a>s of a specific name. as <a href="#frannhammer.models.characterattribute">FrannHammer.Models.CharacterAttribute</a> objects. This call parses the returned <a href="#frannhammer.models.characterattribute">FrannHammer.Models.CharacterAttribute</a>s into <a href="#frannhammer.models.dtos.characterattributerowdto">FrannHammer.Models.DTOs.CharacterAttributeRowDto</a>, similar to how they are displayed on KuroganeHammer.com.
+
+| Name | Description |
+| ---- | ----------- |
+| name | *System.String*<br> |
+| fields | *System.String*<br>Specify which specific pieces of the response model you need via comma-separated values. 
+E.g., id,name to get back just the id and name.
+ |
+
+#### Returns
+
+
+
 ### GetSmashAttributeType(id, fields)
 
 Get a specific <a href="#frannhammer.models.smashattributetype">FrannHammer.Models.SmashAttributeType</a>.
@@ -1479,6 +1873,21 @@ Get a specific <a href="#frannhammer.models.smashattributetype">FrannHammer.Mode
 | Name | Description |
 | ---- | ----------- |
 | id | *System.Int32*<br> |
+| fields | *System.String*<br>Specify which specific pieces of the response model you need via comma-separated values. 
+E.g., id,name to get back just the id and name.
+ |
+
+#### Returns
+
+
+
+### GetSmashAttributeTypeByName(name, fields)
+
+Get a specific <a href="#frannhammer.models.smashattributetype">FrannHammer.Models.SmashAttributeType</a> by name.
+
+| Name | Description |
+| ---- | ----------- |
+| name | *System.String*<br> |
 | fields | *System.String*<br>Specify which specific pieces of the response model you need via comma-separated values. 
 E.g., id,name to get back just the id and name.
  |
@@ -1507,7 +1916,7 @@ Create a new <a href="#frannhammer.models.smashattributetype">FrannHammer.Models
 
 | Name | Description |
 | ---- | ----------- |
-| dto | *FrannHammer.Models.SmashAttributeTypeDto*<br> |
+| dto | *FrannHammer.Models.DTOs.SmashAttributeTypeDto*<br> |
 
 #### Returns
 
@@ -1520,7 +1929,7 @@ Update an existing <a href="#frannhammer.models.smashattributetype">FrannHammer.
 | Name | Description |
 | ---- | ----------- |
 | id | *System.Int32*<br> |
-| dto | *FrannHammer.Models.SmashAttributeTypeDto*<br> |
+| dto | *FrannHammer.Models.DTOs.SmashAttributeTypeDto*<br> |
 
 #### Returns
 
@@ -1549,7 +1958,7 @@ Delete a <a href="#frannhammer.models.throw">FrannHammer.Models.Throw</a>.
 
 ### GetThrow(id, fields)
 
-Get a specific <a href="#frannhammer.models.throwdto">FrannHammer.Models.ThrowDto</a>s details.
+Get a specific <a href="#frannhammer.models.dtos.throwdto">FrannHammer.Models.DTOs.ThrowDto</a>s details.
 
 | Name | Description |
 | ---- | ----------- |
@@ -1564,7 +1973,7 @@ E.g., id,name to get back just the id and name.
 
 ### GetThrows(fields)
 
-Get all <a href="#frannhammer.models.throwdto">FrannHammer.Models.ThrowDto</a>s.
+Get all <a href="#frannhammer.models.dtos.throwdto">FrannHammer.Models.DTOs.ThrowDto</a>s.
 
 | Name | Description |
 | ---- | ----------- |
@@ -1578,11 +1987,11 @@ E.g., id,name to get back just the id and name.
 
 ### PostThrow(dto)
 
-Create a new <a href="#frannhammer.models.throwdto">FrannHammer.Models.ThrowDto</a>.
+Create a new <a href="#frannhammer.models.dtos.throwdto">FrannHammer.Models.DTOs.ThrowDto</a>.
 
 | Name | Description |
 | ---- | ----------- |
-| dto | *FrannHammer.Models.ThrowDto*<br> |
+| dto | *FrannHammer.Models.DTOs.ThrowDto*<br> |
 
 #### Returns
 
@@ -1590,12 +1999,12 @@ Create a new <a href="#frannhammer.models.throwdto">FrannHammer.Models.ThrowDto<
 
 ### PutThrow(id, dto)
 
-Update a <a href="#frannhammer.models.throwdto">FrannHammer.Models.ThrowDto</a>.
+Update a <a href="#frannhammer.models.dtos.throwdto">FrannHammer.Models.DTOs.ThrowDto</a>.
 
 | Name | Description |
 | ---- | ----------- |
 | id | *System.Int32*<br> |
-| dto | *FrannHammer.Models.ThrowDto*<br> |
+| dto | *FrannHammer.Models.DTOs.ThrowDto*<br> |
 
 #### Returns
 
@@ -1657,7 +2066,7 @@ Create a new <a href="#frannhammer.models.throwtype">FrannHammer.Models.ThrowTyp
 
 | Name | Description |
 | ---- | ----------- |
-| dto | *FrannHammer.Models.ThrowTypeDto*<br> |
+| dto | *FrannHammer.Models.DTOs.ThrowTypeDto*<br> |
 
 #### Returns
 
@@ -1670,7 +2079,7 @@ Update a <a href="#frannhammer.models.throwtype">FrannHammer.Models.ThrowType</a
 | Name | Description |
 | ---- | ----------- |
 | id | *System.Int32*<br> |
-| dto | *FrannHammer.Models.ThrowTypeDto*<br> |
+| dto | *FrannHammer.Models.DTOs.ThrowTypeDto*<br> |
 
 #### Returns
 
