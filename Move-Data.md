@@ -45,7 +45,7 @@ Think of the largest table on a character page on the KuroganeHammer web site.  
 
 However, we're not limited to just getting a character's moves.  Consumers can get move data of a specific name as well.  For example:
 
-`/api/moves/byname?name=Jab%201 //gets back all moves named 'Jab 1'`
+`/api/moves/name/Jab 1 //gets back all moves named 'Jab 1'`
 
 Now all of the Jab 1 frame data stored can be checked out at once.  Names of moves are stored as they appear on the KuroganeHammer website so if you're looking to compare a move, check there to get the name.
 
