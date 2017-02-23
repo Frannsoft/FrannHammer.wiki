@@ -20,5 +20,3 @@ body:{"attackerPercent": 100}
 The response should be 1.0847826086956522.  NOTE: Swagger can populate the body based on the specified model and default data for you if you click inside the Model box on the right of the request.  It says "Click to set as parameter value" underneath.
 
 While this amount of decimal places may be extreme, we want to be PRECISE.
-
-(WIP)
