@@ -25,7 +25,7 @@ This data can be retrieved for a specific character like so:
 
 Additionally, movement data can be compared without being attached to a character-based request.  This means a call like the following will bring back all the movement data of a specific name:
 
-`/api/movements/byname?name=run%20speed //brings back the run speeds of all characters`
+`/api/movements/name/run speed //brings back the run speeds of all characters`
 
 Other queries revolving around movement data are being worked on and hopefully coming soon.  This includes
 
