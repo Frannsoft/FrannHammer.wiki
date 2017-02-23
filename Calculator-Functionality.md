@@ -1,3 +1,5 @@
+### NOTE: As of 0.5.0 (now live) Calculator functionality has been made obsolete.  This functionality has been covered by other devs in a much more robust manner.  See: http://rubendal.github.io/Sm4sh-Calculator/ (which consumes portions of this api)
+
 ### NOTE: As of 0.2.0 (now live) Calculator functionality is offline while it is being worked on.
 (Below is documented for historical purposes).
 
