@@ -27,9 +27,9 @@ Yes, that name is hideously long and annoying.  It is also free!
 
 A couple things to note:  This is **not** hosted on the same server as the production build.  I'm currently trying out Azure and if all goes well I will most likely move the production build to Azure as well.  I get a lot more analytics and can respond to feedback much more quickly using Azure over the current host.  Along with that, the current server has had a few issues crop up randomly that cause the API to malfunction (e.g., unplanned restarts with Sql Server not starting post-reboot).
 
-Also, in the beta build the database is now hosted by [mLab](https://mlab.com/).  I've switched from Sql Server and Entity Framework to MongoDb with the C# driver.  Storing data as documents rather than in tables of relational data increase flexibility a ton was a major factor in enabling support for unique properties on characters.
+Also, in the beta build the database is now hosted by [mLab](https://mlab.com/).  I've switched from Sql Server and Entity Framework to MongoDb with the C# driver.  Storing data as documents rather than in tables of relational data increase flexibility a ton and was a major factor in enabling support for unique properties on characters.
 
-The `README` file will be updated with shiny new badges and information pointing to the beta deployment as well as keeping the existing master deployment people will use most often.
+The `README` file will be updated with info pointing to the beta deployment as well as keeping the existing master deployment people will use most often.
 
 *Keep in mind the beta build is considered unstable, yet will always get the updates as soon as they're completed and ready for testing.*
 
@@ -40,4 +40,4 @@ Here's an example: http://beta-api-kuroganehammer.azurewebsites.net/api/characte
 
 ### Custom Response Objects Support:
 
-You'll probably notice the ability to request specific fields is not present.  I've decided to remove this feature. Custom responses caused problems everywhere outside of the root level of response objects including error handling, response building and caching.  Technology like [GraphQL](http://graphql.org/) will hopefully solve the issue I and others are/were attempting to solve with this type of approach anyways.  Even then, it seems controversial as to whether or not this approach scales well.  No point in reinventing the wheel.  If there ends up being incredibly high demand for this I'll reconsider.
+You'll probably notice the ability to request specific fields is not present.  I've decided to remove this feature. Custom responses caused problems everywhere outside of the root level of response objects including error handling, response building and caching.  Technology like [GraphQL](http://graphql.org/) will hopefully solve the issue I and others are/were attempting to mitigate with this type of approach anyways.  Even then, it seems controversial as to whether or not this approach scales well.  No point in reinventing the wheel.  If there ends up being incredibly high demand for this I'll reconsider.
