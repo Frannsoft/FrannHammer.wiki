@@ -1,6 +1,6 @@
 ## FrannHammer API version 0.6.0 - Major Changes
 
-Test out the beta here: [![Swagger Docs](https://img.shields.io/badge/Swagger%20Docs-Live-orange.svg)](http://beta-api-kuroganehammer.azurewebsites.net/swagger/)
+Test drive the beta here: [![Swagger Docs](https://img.shields.io/badge/Swagger%20Docs-Live-orange.svg)](http://beta-api-kuroganehammer.azurewebsites.net/swagger/)
 
 It's been *long* time coming, but v0.6.0 is finally here.  There are a ton of structural changes as well a slew of new features in this release.  The tech stack and infrastructure has changed as well. This release has involved learning several technologies I've wanted to check out for a while and the problems I wanted to address in the API coincided with learning them.
 
