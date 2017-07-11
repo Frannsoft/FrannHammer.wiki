@@ -22,7 +22,8 @@ For an example of what this entails take a look at [LimitBreakScraper](https://g
 
 Other major new features with v0.6.0 include an official beta deployment.  I needed to make sure consumers had time to give feedback and adjust to the new responses so a new endpoint exists that will be the beta stream for the API.  Also, with the 0.5.0 release I broke some apps and want to avoid doing that again.  
 
-Current **BETA** endpoint: http://beta-api-kuroganehammer.azurewebsites.net/api 
+Current **BETA** endpoint: http://beta-api-kuroganehammer.azurewebsites.net/api   
+
 Yes, that name is hideously long and annoying.  It is also free!
 
 A couple things to note:  This is **not** hosted on the same server as the production build.  I'm currently trying out Azure and if all goes well I will most likely move the production build to Azure as well.  I get a lot more analytics and can respond to feedback much more quickly using Azure over the current host.  Along with that, the current server has had a few issues crop up randomly that cause the API to malfunction (e.g., unplanned restarts with Sql Server not starting post-reboot).
