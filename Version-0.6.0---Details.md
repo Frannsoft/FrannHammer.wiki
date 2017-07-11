@@ -2,6 +2,14 @@
 
 Test out the beta here! [![Swagger Docs](https://img.shields.io/badge/Swagger%20Docs-Live-orange.svg)](http://beta-api-kuroganehammer.azurewebsites.net/swagger/)
 
+**TL;DR**
+- Can now get unique properties of a character back (e.g., Cloud's frame data with Limit)
+- Support for unique properties includes ability to scrape data outside of KuroganeHammer.com via Pull Requests
+- Now using MongoDb instead of Sql Server as a datastore
+- Custom response objects via `fields` in request url are deprecated
+- Responses now contain Hypermedia links
+- Hosted on Azure
+
 Full project details here if you're interested - https://github.com/Frannsoft/FrannHammer/projects/1 
 
 It's been *long* time coming, but v0.6.0 is finally here.  There are a ton of structural changes as well a slew of new features in this release.  The tech stack and infrastructure has changed as well. This release has involved learning several technologies I've wanted to check out for a while and the problems I wanted to address in the API coincided with learning them.
