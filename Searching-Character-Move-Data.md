@@ -20,8 +20,7 @@ And the following request body:
 ##### [Range Constraint Option Details](https://github.com/Frannsoft/FrannHammer/blob/develop/FrannHammer.Models/RangeConstraint.cs) option details wiki page
 
 
-This request will bring back all of the `/moves` that have a `BaseDamage` attribute equal to 10.  It will bring back the whole `move` entry and not just the `BaseDamage` by default.  If interested 
-in getting back a subset of the found `move` entries check out this [wiki entry](https://github.com/Frannsoft/FrannHammer/wiki/Custom-tailored-response-body)
+This request will bring back all of the `/moves` that have a `BaseDamage` attribute equal to 10.
 
 ***
 
