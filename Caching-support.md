@@ -12,7 +12,7 @@ As example of this can be seen with your browser and a traffic monitoring tool (
 
 The following request is made through the Chrome browser: 
 
-`http://localhost/KHApi/api/characters` - localhost is just for demo purposes.  You'll be using the published api available at this root (http://api.kuroganehammer.com/api)
+`http://localhost/KHApi/api/characters` - localhost is just for demo purposes.  You'll be using the published api available at this root (http://beta-api-kuroganehammer.azurewebsites.net/api)
 
 Observe the ETag in your traffic monitoring tool (or just the response header):
 
