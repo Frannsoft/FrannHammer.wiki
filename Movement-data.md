@@ -1,4 +1,4 @@
-Remember, the [Live Docs](http://api.kuroganehammer.com/swagger/ui/index#/) will help you see this in action.
+Remember, the [Live Docs](http://beta-api-kuroganehammer.azurewebsites.net/swagger/ui/index) will help you see this in action.
 
 Movement data largely consists of that first table you see near the top of a character page on the KuroganeHammer website.  This involves data such as Gravity, Fall Speed, Tether, Crawl, Max Jumps, etc.  
 
