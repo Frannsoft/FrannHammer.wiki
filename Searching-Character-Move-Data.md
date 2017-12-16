@@ -1,4 +1,4 @@
-[This page is currently outdated.  Move search can now be found in `/api/characters/*/search`.  Take a look [here](http://beta-api-kuroganehammer.azurewebsites.net/swagger/ui/index#!/Character/Character_GetAllMovesForCharacterByNameWhereFilter) for details.
+**[This page is currently outdated.  Move search can now be found in `/api/characters/*/search`.  Take a look [here](http://beta-api-kuroganehammer.azurewebsites.net/swagger/ui/index#!/Character/Character_GetAllMovesForCharacterByNameWhereFilter) for details.]**
 
 Character's move data can be searched and retrieved based on specific criteria that a move meets.  For example, if looking for all moves that have a `BaseDamage` of `10` the necessary request would
 look like this:
