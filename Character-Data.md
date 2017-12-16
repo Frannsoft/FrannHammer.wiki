@@ -1,6 +1,6 @@
 Pulling back Character data is a cornerstone feature as it leads into the majority of other data. **This is great place to start if you are looking to figure out the basics of the API.**
 
-Remember, the [Live Docs](http://api.kuroganehammer.com/swagger/ui/index#/) will help you see this in action:
+Remember, the [Live Docs](http://beta-api-kuroganehammer.azurewebsites.net/swagger/ui/index) will help you see this in action:
 
 Get all character metadata:
 
