@@ -1,4 +1,6 @@
-Remember, the [Live Docs](http://api.kuroganehammer.com/swagger/ui/index#/) will help you see this in action.
+**[Throw type data is now obsolete with the current version of the API.  This page will be removed soon.]**
+
+Remember, the [Live Docs](http://beta-api-kuroganehammer.azurewebsites.net/swagger/ui/index) will help you see this in action.
 
 Throw Type data is used to determine the specific type of Throw data.  The current types are:
 
