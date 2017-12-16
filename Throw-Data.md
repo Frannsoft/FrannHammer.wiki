@@ -1,4 +1,4 @@
-Remember, the [Live Docs](http://api.kuroganehammer.com/swagger/ui/index#/) will help you see this in action.
+Remember, the [Live Docs](http://beta-api-kuroganehammer.azurewebsites.net/swagger/ui/index) will help you see this in action.
 
 Throw data is stored separately from move data, but it also shares some of the characteristics of standard moves.  Due to this, throw response data contains a reference to the Move Id.  Using this MoveId will help you get that additional data when necessary.
 
