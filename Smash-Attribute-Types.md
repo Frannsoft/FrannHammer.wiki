@@ -1,3 +1,5 @@
+**[This page is currently outdated.  For more information take a look [here](http://beta-api-kuroganehammer.azurewebsites.net/swagger/ui/index#!/CharacterAttribute/CharacterAttribute_GetAllCharacterAttributeTypes)]**
+
 Remember, the [Live Docs](http://beta-api-kuroganehammer.azurewebsites.net/swagger/ui/index) will help you see this in action.  This might be especially useful in this guide as the data structures get a bit more complex.  Swagger will prettify the response body for you, making it easier to read.  The raw request data is not prettified.
 
 Smash Attribute Types consist of all the possible types of Sm4sh-based data.  All the types currently available can be seen here:
