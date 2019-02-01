@@ -1,6 +1,6 @@
 ## FrannHammer API version 0.6.0+ - Major Changes
 
-Test out the beta here! [![Swagger Docs](https://img.shields.io/badge/Swagger%20Docs-Live-orange.svg)](http://beta-api-kuroganehammer.azurewebsites.net/swagger/)
+Test out the current version here! [![Swagger Docs](https://img.shields.io/badge/Swagger%20Docs-Live-orange.svg)](http://beta-api-kuroganehammer.azurewebsites.net/swagger/)
 
 **TL;DR**
 - Can now get unique properties of a character back (e.g., Cloud's frame data with Limit)
