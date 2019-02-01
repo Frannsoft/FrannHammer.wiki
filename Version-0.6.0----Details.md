@@ -46,7 +46,3 @@ The `README` file will be updated with info pointing to the beta deployment as w
 When test driving the beta build you'll notice a new property in response objects named `Links`.  This contains endpoints for additional information around the resource you requested, hopefully making it easier to 'discover' other features as well as maintain them in your app.  For more information on hypermedia APIs and HATEOAS take a look [here](http://restfulapi.net/hateoas/).
 
 Here's an example: http://beta-api-kuroganehammer.azurewebsites.net/api/characters/name/greninja (note: You might need to prettify this to make it a bit more readable)
-
-### Custom Response Objects Support:
-
-You'll probably notice the ability to request specific fields is not present.  I've decided to remove this feature. Custom responses caused problems everywhere outside of the root level of response objects including error handling, response building and caching.  Technology like [GraphQL](http://graphql.org/) will hopefully solve the issue I and others are/were attempting to mitigate with this type of approach anyways.  Even then, it seems controversial as to whether or not this approach scales well.  No point in reinventing the wheel.  If there ends up being incredibly high demand for this I'll reconsider.
