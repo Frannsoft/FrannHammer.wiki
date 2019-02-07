@@ -9,7 +9,7 @@ Allows consumers to pull back the data displayed on KuroganeHammer's site as JSO
 
 Live API documentation for current master version can be found via [Swagger docs](http://beta-api-kuroganehammer.azurewebsites.net/swagger/ui/index)  
 
-Interested in testing out the (WIP) changes for Ultimate support? [Take a look here.](https://github.com/Frannsoft/FrannHammer/wiki/How-to-test-out-the-Ultimate-support-changes) 
+**Interested in testing out the (WIP) changes for Ultimate support? [Take a look here.](https://github.com/Frannsoft/FrannHammer/wiki/How-to-test-out-the-Ultimate-support-changes)**
 
 A good place to get started is the [Character Data page](https://github.com/Frannsoft/FrannHammer/wiki/Character-Data).
 
