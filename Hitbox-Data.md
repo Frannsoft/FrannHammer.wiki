@@ -2,7 +2,9 @@ Remember, the [Live Docs](http://beta-api-kuroganehammer.azurewebsites.net/swagg
 
 Hitbox data is returned as part of `/moves` requests. 
 
-An example would be: `api/characters/name/bowser/moves`. This returns a collection of Bowser's moves. Here's an excerpt:
+An example would be: `api/characters/name/bowser/moves`. This returns a collection of Bowser's moves. 
+
+Here's an excerpt:  
 
 ```
 [
