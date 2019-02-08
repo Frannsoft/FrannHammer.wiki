@@ -1,35 +1,28 @@
 Remember, the [Live Docs](http://beta-api-kuroganehammer.azurewebsites.net/swagger/ui/index) will help you see this in action.
 
-Movement data largely consists of that first table you see near the top of a character page on the KuroganeHammer website.  This involves data such as Gravity, Fall Speed, Tether, Crawl, Max Jumps, etc.  
+Movement data is returned as part of `/movement` requests.
 
-This data can be retrieved for a specific character like so:
+An example would be: `api/characters/name/bowser/movement`. This returns a collection of Bowser's movement data. This can include Weight, Max Jumps, Ability to tether, Wall Jumps, Wall Cling, etc.
 
-`/api/characters/{id}/movements`
+Here's an excerpt: 
+```
+ {
+    "InstanceId": "5c2a14854696596e10861cdc",
+    "Name": "Max Jumps",
+    "OwnerId": 2,
+    "Owner": "Bowser",
+    "Value": "2",
+    "Links": [
+      {
+        "Rel": "self",
+        "Href": "http://beta-api-kuroganehammer.azurewebsites.net/api/movements/5c2a14854696596e10861cdc"
+      },
+      {
+        "Rel": "character",
+        "Href": "http://beta-api-kuroganehammer.azurewebsites.net/api/characters/name/Bowser"
+      }
+    ]
+  },
 
-##### Movement data model overview
-
-- **id** - The Id of the movement entry as it exists in the database
-
-- **name** - The name of the movement entry
-
-- **ownerId** - The Id of the character who this movement entry pertains to
-
-- **value** - The actual value of the movement entry
-
-- **characterName** - The name of the character who this movement data belongs to.  Most likely going away
-
-- **thumbnailUrl** - The url of the roster-type image of the character who this movement data belongs to.  Most likely going away
-
-- **lastModified** - The datetime this data was last changed
-
-
-Additionally, movement data can be compared without being attached to a character-based request.  This means a call like the following will bring back all the movement data of a specific name:
-
-`/api/movements/name/run speed //brings back the run speeds of all characters`
-
-Other queries revolving around movement data are being worked on and hopefully coming soon.  This includes
-
-- Sorting and Organizing data server-side
-- Get back movements of a specific type based on Id
-- Get back movements of a specific type based on a certain threshold (e.g., Only get Gravity > x movements)
-- Light-weight responses that include only the Id and perhaps the Value
+...rest of movement data
+```
