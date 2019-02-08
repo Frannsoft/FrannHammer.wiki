@@ -119,3 +119,9 @@ Feedback is definitely welcome on the usability of this approach, especially con
 - Missing Smash4 Character Attribute data added - [#248](https://github.com/Frannsoft/FrannHammer/issues/248)
 - Ness missing Run Speed on Smash4 Character Attributes - [#256](https://github.com/Frannsoft/FrannHammer/issues/256)
 - PAC-MAN's grabs header listed on Moves - [#257](https://github.com/Frannsoft/FrannHammer/issues/257)
+
+## Technical changes
+- The API was migrated from ASP.NET Full Framework to ASP.NET Core - [#260](https://github.com/Frannsoft/FrannHammer/issues/260)
+- KH site data is now stored entirely in memory instead of in an external store - [#263](https://github.com/Frannsoft/FrannHammer/issues/263)
+
+For a full list of changes check out the [v0.7.0 Milestone](https://github.com/Frannsoft/FrannHammer/milestone/11)
