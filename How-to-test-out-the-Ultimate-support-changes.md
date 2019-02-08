@@ -2,7 +2,8 @@ The Testing endpoint is now live for Ultimate support!
 
 Thank you to all who use this API. Feedback is welcome on all of the changes below. You can create an Issue in this repository or message me on twitter at franndotexe.
 
-The url to use for testing is: `https://test-khapi.frannsoft.com/api`. 
+The url to use for testing is: **`https://test-khapi.frannsoft.com/api`**. 
+
 **NOTE: This is only the testing url. The production url will be different.**
 
 To test out the changes mentioned below check out the new Swagger page here!  
