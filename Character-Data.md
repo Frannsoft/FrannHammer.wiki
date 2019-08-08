@@ -6,6 +6,8 @@ Get all character metadata:
 
 `/api/characters` -> This will pull back data like the Id, Name, image urls, color themes from KH, etc.  No move, movement or attribute will be contained in this response.  At the very least, this allows consumers to get the Id of a character.
 
+**To get Ultimate data, add `?game=ultimate` to the end of your request uri.**
+
 ##### Character data model overview
 
 - **OwnerId** - The Id of the character according to the api
