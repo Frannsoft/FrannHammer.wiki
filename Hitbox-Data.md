@@ -1,4 +1,4 @@
-Remember, the [Live Docs](http://beta-api-kuroganehammer.azurewebsites.net/swagger/ui/index) will help you see this in action.
+Remember, the [Live Docs](https://api.kuroganehammer.com/swagger/index.html) will help you see this in action.
 
 Hitbox data is returned as part of `/moves` requests. 
 
